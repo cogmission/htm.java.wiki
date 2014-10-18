@@ -11,6 +11,6 @@ The anticipated roadmap is as follows:
 
 3.) Following this, Layer and Regional constructs will be created to coordinate and manage data flow in a given hierarchy.
 
-4.) Then we'll loop around and take a look at what "Research" sensorymotor based new development can be formally pulled in and guide the reshaping of the Java version to a form that reflects the most current theory.
+4.) Then we'll loop around and take a look at what "Research" sensorymotor based new development can be formally pulled in and guide the reshaping of the Java version to a form that reflects the most current theory. For more on the new development see [here](https://github.com/numenta/nupic/wiki/Sensorimotor-Integration)
 
 5.) Then we'll do an optimization/performance pass over the entire codebase to make it at least as fast as whatever C++ version is available.  (*wink*)
