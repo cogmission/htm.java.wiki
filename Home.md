@@ -6,6 +6,7 @@ The official wiki for the **Java&trade;** language port of the [_**Numenta Platf
 
 For general information about **NuPIC**, **Numenta**, and the **Cortical Learning Algorithm**, please go to <http://numenta.org>.
 
+[Browse Java Docs](http://cognitionmission.com/nupic/java/doc)
 
 ###Ok, so?###
 Ok, so... Everyone knows that when the singularity is created, it will be written in the Java language right? <BR>
