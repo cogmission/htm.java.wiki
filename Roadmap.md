@@ -9,7 +9,7 @@ The anticipated roadmap is as follows:
 
 2.) Classifiers will then be next on the list which will complete the current hierarchy of functionality.
 
-3.) Following this, Layer and Regional constructs will be created to coordinate and manage data flow in this hierarchy.
+3.) Following this, Layer and Regional constructs will be created to coordinate and manage data flow in a given hierarchy.
 
 4.) Then we'll loop around and take a look at what "Research" sensorymotor based new development can be formally pulled in and guide the reshaping of the Java version to a form that reflects the most current theory.
 
