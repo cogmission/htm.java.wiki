@@ -19,4 +19,4 @@ Ok, well some of us in the [NuPIC Community](http://numenta.org/community.html) 
 
 Throughout the development of htm.java, there was an emphasis on keeping a 1-to-1 correlation between the methods and functions implementing each algorithm in the Java and Python versions. To this end, it is estimated that 98% of the Python tests in each module have the *exact* same output produced within the Java unit tests and integration tests. The only place where they differ is in places where calls to an underlying Random Number Generator have a significant impact - however, even in those places, every other aspect of the code output is carefully monitored to ensure that, had certain initial parameters been the same, the two versions (Python and Java) would produce the exact same output. This was achieved by altering the Python tests temporarily to be initialized with the same values with which the Java version was initialized - and making sure the output produced was the same!
 
-**Next:**  [Architecture](https://github.com/numenta/htm.java/wiki/Usability)
+**Next:**  [Usability](https://github.com/numenta/htm.java/wiki/Usability)
