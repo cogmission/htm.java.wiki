@@ -1,7 +1,7 @@
 ## On the road again...
 
 At this point the SpatialPooler can be connected to the TemporalMemory to produce output
-within a given Java project - since those two classes represent the major inference functionality of NuPIC. However, in order to exactly reproduce the convenience of the [Online Prediction Framework](https://github.com/numenta/nupic/wiki/Online-Prediction-Framework), other structures would needed - and so those are next on the list to be implemented. 
+within a given Java project - since those two classes represent the major inference functionality of NuPIC. However, in order to exactly reproduce the convenience of the [Online Prediction Framework](https://github.com/numenta/nupic/wiki/Online-Prediction-Framework), other structures would be needed - and so those are next on the list to be implemented. 
 
 The anticipated roadmap is as follows:
 
