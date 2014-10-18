@@ -1,3 +1,4 @@
+* [Introduction (Home)](https://github.com/numenta/htm.java/wiki#introduction)
 * [Usability](https://github.com/numenta/htm.java/wiki/Usability)
 * [Architecture](https://github.com/numenta/htm.java/wiki/Architecture)
 * [Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
