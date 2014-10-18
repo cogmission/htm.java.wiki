@@ -22,6 +22,6 @@ The anticipated roadmap is as follows:
 * SpatialPooler examples: [found here](https://github.com/numenta/nupic/tree/master/examples/sp)
 * TemporalPooler examples: [found here](https://github.com/numenta/nupic/tree/master/examples/tp)
 
-# For up-to-the-minute tracking of updates, follow: [#HtmJavaDevUpdates](https://twitter.com/hashtag/HtmJavaDevUpdates?src=hash)
+**For up-to-the-minute tracking of updates, follow:** [#HtmJavaDevUpdates](https://twitter.com/hashtag/HtmJavaDevUpdates?src=hash)
 
 **Next:** [Browse Java Docs](http://www.cognitionmission.com/nupic/java/doc/)
