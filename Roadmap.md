@@ -13,4 +13,8 @@ The anticipated roadmap is as follows:
 
 4.) Then we'll loop around and take a look at what "Research" sensorymotor based new development can be formally pulled in and guide the reshaping of the Java version to a form that reflects the most current theory. For more on the new development see [here](https://github.com/numenta/nupic/wiki/Sensorimotor-Integration)
 
-5.) Then we'll do an optimization/performance pass over the entire codebase to make it at least as fast as whatever C++ version is available.  (*wink*)
+5.) Swarming. This may be out of order (to be determined later)
+
+6.) Then we'll do an optimization/performance pass over the entire codebase to make it at least as fast as whatever C++ version is available.  (*wink*)
+
+7.) Demos (Could use immediate collaborative contribution here; right now to implement the Python examples of direct component usage such as direct SpatialPooler usage examples or TemporalMemory direct usage examples!!)  This would be very useful!
