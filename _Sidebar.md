@@ -1,5 +1,4 @@
 * [Usability](https://github.com/numenta/htm.java/wiki/Usability)
 * [Architecture](https://github.com/numenta/htm.java/wiki/Architecture)
-* Roadmap
-* Usage considerations
+* [Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
 * [Browse Java Docs](http://cognitionmission.com/nupic/java/doc)
