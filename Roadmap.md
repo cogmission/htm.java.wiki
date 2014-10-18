@@ -17,7 +17,7 @@ The anticipated roadmap is as follows:
 
 6.) Then we'll do an optimization/performance pass over the entire codebase to make it at least as fast as whatever C++ version is available.  (*wink*)
 
-7.) Demos (Could use immediate collaborative contribution here; right now to implement the Python examples of direct component usage such as direct SpatialPooler usage examples or TemporalMemory direct usage examples!!)  This would be very useful!
+7.) Demos (**Could use immediate collaborative contribution here**; right now to implement the Python examples of direct component usage such as direct SpatialPooler usage examples or TemporalMemory direct usage examples!!)  This would be very useful!
 
 * SpatialPooler examples: [found here](https://github.com/numenta/nupic/tree/master/examples/sp)
 * TemporalPooler examples: [found here](https://github.com/numenta/nupic/tree/master/examples/tp)
