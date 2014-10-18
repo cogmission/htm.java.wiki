@@ -5,7 +5,7 @@ within a given Java project - since those two classes represent the major infere
 
 The anticipated roadmap is as follows:
 
-1.) Create the BaseEncoder and derivative encoders which are currently relevant (since one or two may have become obsolete). The culmination of which should be the GEOSpatialEncoder.
+1.) Create the BaseEncoder and derivative encoders which are currently relevant (since one or two may have become obsolete). The culmination of which should be the GEOSpatialEncoder. For more discussions of these [see here](https://github.com/numenta/nupic/wiki/Encoders)
 
 2.) Classifiers will then be next on the list which will complete the current hierarchy of functionality.
 
