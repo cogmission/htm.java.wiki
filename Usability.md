@@ -12,4 +12,6 @@ The output of the SpatialPooler is fed into the TemporalPooler which then output
 
 While it is true that some missing components will limit the usability of this code in its present stage of development, there is still some basic utility which can be derived; and rest assured, more is on its way in the upcoming weeks!
 
+For more information about upcoming development, see: [the Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
+
 **Next:**  [Architecture](https://github.com/numenta/htm.java/wiki/Architecture)
