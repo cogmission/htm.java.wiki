@@ -17,4 +17,4 @@ Additionally, the [Connections](http://www.cognitionmission.com/nupic/java/doc/o
 
 The above separation will allow total freedom of reuse, elimination of redundancy with multiple hierarchies, memory conservation, serialization/persistence, and isolation for the purposes of adding concurrency or parallelism later.
 
-**NEXT:** [Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
+**Next:** [Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
