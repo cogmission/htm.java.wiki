@@ -7,6 +7,8 @@ The anticipated roadmap is as follows:
 
 1.) Create the BaseEncoder and derivative encoders which are currently relevant (since one or two may have become obsolete). The culmination of which should be the GEOSpatialEncoder. For more discussions of these [see here](https://github.com/numenta/nupic/wiki/Encoders)
 
+**NOTE: 2 encoders are now completed: _ScalarEncoder_, and _CategoryEncoder_!**
+
 2.) Classifiers will then be next on the list which will complete the current hierarchy of functionality.
 
 3.) Following this, Layer and Regional constructs will be created to coordinate and manage data flow in a given hierarchy.
