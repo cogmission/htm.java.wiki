@@ -9,6 +9,8 @@ The anticipated roadmap is as follows:
 
 **NOTE: 2 encoders are now completed: _ScalarEncoder_, and _CategoryEncoder_!**
 
+### Call to Arms: [HTM.java needs you!](http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/2014-November/002819.html)
+
 2.) Classifiers will then be next on the list which will complete the current hierarchy of functionality.
 
 3.) Following this, Layer and Regional constructs will be created to coordinate and manage data flow in a given hierarchy.
