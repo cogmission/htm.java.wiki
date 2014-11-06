@@ -1,6 +1,6 @@
 #Eclipse Development Environment Setup
 
-Below you'll find a step by step procedure for setting up your development environment in Eclipse (recommended). The reason this is recommended is because it is known by this author that by using the PyDev (Python Plugin: in Eclipse click "help > Eclipse Marketplace" in search field type PyDev or Python) you can run both the Python version of NuPIC and the Java version side by side!. This text was written during the "porting phase" of htm.java which is occurring rapidly and may not apply by the time you read this.
+Below you'll find a step by step procedure for setting up your development environment in Eclipse (recommended). The reason this is recommended is because it is known by this author that by using the PyDev (Python Plugin: in Eclipse click "help > Eclipse Marketplace" in the search field type PyDev or Python) you can run both the Python version of NuPIC and the Java version side by side!. This text was written during the "porting phase" of htm.java which is occurring rapidly and may not apply by the time you read this.
 
 If you have Eclipse already setup, you can skip step 1 and 2.
 
