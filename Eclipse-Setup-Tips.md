@@ -38,7 +38,7 @@ If you have Eclipse already setup, you can skip step 1 and 2.
 
 This will allow you to build the project! :-)
 
-To get the tests to run, from the top menu bar, click on the tiny black down-arrow to the right of the round green button with the right-facing white arrow. This is your "Run" button used to launch any Java executables. You can set up run configurations from here, but usually if you have a test class or any Java file with a "public static void main(String[] args) method in it, you can just right-click anywhere in the file or right-click the file in the "Package Explorer" and click "Run As > <Application> or <JUnit test>".
+To get the tests to run, from the top menu bar, click on the tiny black down-arrow to the right of the round green button with the right-facing white arrow. This is your "Run" button used to launch any Java executables. You can set up run configurations from here, but usually if you have a test class or any Java file with a "public static void main(String[] args) method in it, you can just right-click anywhere in the file or right-click the file in the "Package Explorer" and click "Run As" > "<Application>" or "<JUnit test>".
 
 As always, your mileage may vary depending on exact setups, but this should help 90% of developer environments to get configured correctly!
 
