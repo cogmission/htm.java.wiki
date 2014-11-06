@@ -3,4 +3,4 @@
 * [Architecture](https://github.com/numenta/htm.java/wiki/Architecture)
 * [Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
 * [Browse Java Docs](http://cognitionmission.com/nupic/java/doc)
-* [Eclipse (Dev setup)]
+* [Eclipse (_Dev Setup_)]
