@@ -28,9 +28,13 @@ If you have Eclipse already setup, you can skip step 1 and 2.
 
 ![](http://www.cognitionmission.com/nupic/import_git4.png)
 
-6.) Now setup your build path. Right-click on your project root in the "Package Explorer" tab and choose "Properties" at the bottom of the menu. On the next dialog, click "Java Build Path" and then add two source directories to your path by clicking "Add Folder..." twice and selecting a.) src/main/java, and b.) src/test/java as shown below:
+6.) Now setup your build path. Right-click on your project root in the "Package Explorer" tab and choose "Properties" at the bottom of the menu. On the next dialog, click "Java Build Path" and then add two source directories (from the "Source" tab) to your path by clicking "Add Folder..." twice and selecting a.) src/main/java, and b.) src/test/java as shown below:
 
 ![](http://www.cognitionmission.com/nupic/build_path.png)
+
+... Add the libs/jars to the path. Right click on your project root and at the bottom of the menu click "Properties" again. From the "Libraries" tab, click on "Add JARs" - navigate to "libs" and select all the jars (hold down the <shift> key and select each and every jar). as seen below:
+
+![](http://www.cognitionmission.com/nupic/jars.png)
 
 This will allow you to build the project! :-)
 
