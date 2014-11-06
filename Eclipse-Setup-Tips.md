@@ -14,7 +14,7 @@ If you have Eclipse already setup, you can skip step 1 and 2.
 
 3.) Install Gradle - Nothing to do with Eclipse (yet). This is a system install and you will end up installing both Gradle as a separate tool and the Gradle plugin, information can be found [here](http://www.gradle.org) .  Confirm that Gradle is installed correctly by going to your "terminal" or command line and typing "gradle check" from just inside the htm.java directory. You should see the the project build and tests run and finish with a "success" message.
  
-4.) Open Eclipse in your newly created workspace, and install the Gradle plugin. Click on the top menu bar "Help > Eclipse Marketplace". In the search field type Gradle, and hit <enter>. Follow the directions (install everything).
+4.) Open Eclipse in your newly created workspace, and install the Gradle plugin. Click on the top menu bar "Help > Eclipse Marketplace". In the search field type Gradle, and hit `<enter>`. Follow the directions (install everything).
 
 5.) Import your project **as a Git Project**. From the top menu in Eclipse, choose "File > Import...", then choose "Git > Projects from Git" ... hit next.
 
