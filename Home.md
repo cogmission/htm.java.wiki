@@ -8,6 +8,8 @@ For general information about **NuPIC**, **Numenta**, and the **Cortical Learnin
 
 [Browse Java Docs](http://cognitionmission.com/nupic/java/doc)
 
+For Eclipse development environment setup tips: [click here](https://github.com/numenta/htm.java/wiki/Eclipse-Setup-Tips)
+
 ###Ok, so?###
 Ok, so... Everyone knows that when the singularity is created, it will be written in the Java language right? <BR>
 **HINT:** (This is where you answer, "Yeah, sure... whatever you say.")
