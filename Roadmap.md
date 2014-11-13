@@ -28,4 +28,4 @@ The anticipated roadmap is as follows:
 
 **For up-to-the-minute tracking of updates, follow:** [#HtmJavaDevUpdates](https://twitter.com/hashtag/HtmJavaDevUpdates?src=hash)
 
-**Next:** [Browse Java Docs](http://www.cognitionmission.com/nupic/java/doc/)
+**Next:** [Browse Java Docs](http://numenta.org/docs/htm.java)

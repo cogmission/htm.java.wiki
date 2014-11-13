@@ -18,27 +18,27 @@ If you have Eclipse already setup, you can skip step 1 and 2.
 
 5.) Import your project **as a Git Project**. From the top menu in Eclipse, choose "File > Import...", then choose "Git > Projects from Git" ... hit next.
 
-![Import Git](http://www.cognitionmission.com/nupic/import_git.png)
+![Import Git](images/eclipse-1.png)
 
 ...then choose "Existing local repository"
 
-![](http://www.cognitionmission.com/nupic/import_git2.png)
+![](images/eclipse-2.png)
 
 ... it should look like the following (after clicking "Add" and locating your htm.java clone directory)
 
-![](http://www.cognitionmission.com/nupic/import_git3.png)
+![](images/eclipse-3.png)
 
 ... Import existing projects should already be selected. If not, select it and click "Finish"
 
-![](http://www.cognitionmission.com/nupic/import_git4.png)
+![](images/eclipse-4.png)
 
 6.) Now setup your build path. Right-click on your project root in the "Package Explorer" tab and choose "Properties" at the bottom of the menu. On the next dialog, click "Java Build Path" and then add two source directories (from the "Source" tab) to your path by clicking "Add Folder..." twice and selecting a.) src/main/java, and b.) src/test/java as shown below:
 
-![](http://www.cognitionmission.com/nupic/build_path.png)
+![](images/eclipse-5.png)
 
 ... Add the libs/jars to the path. Right click on your project root and at the bottom of the menu click "Properties" again. From the "Libraries" tab, click on "Add JARs" - navigate to "libs" and select all the jars (hold down the <shift> key and select each and every jar). as seen below:
 
-![](http://www.cognitionmission.com/nupic/jars.png)
+![](images/eclipse-6.png)
 
 This will allow you to build the project! :-)
 
