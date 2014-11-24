@@ -9,7 +9,7 @@ We say "basic component", because typically the entry point would be a containin
 In order to produce SDR's, an Encoder is required. There are several Python encoders; some for general use and some for more specialized use cases. If you are anxious to get started using the Java version of the CLA algorithms, then at least a rudimentary implementation of these would be required. **(Fear not! The Java version of this functionality is being developed as we speak!)** This information is merely provided for those who absolutely cannot wait :-)
 
 
-**NOTE: 2 encoders are now completed: _ScalarEncoder_, and _CategoryEncoder_!**
+**UPDATE !!: 6 encoders are now completed: _ScalarEncoder_, _CategoryEncoder_, _CoordinateEncoder_, _GeospatialCoordinateEncoder_, _PassThruEncoder_, and _SparsePassThruEncoder_!**
 
 
 The output of the SpatialPooler is fed into the TemporalPooler which then outputs SDR's representing predicted input of the next inferencing cycle. In order to relate this "prediction" to a result in the context of the input, in some cases a Classifier is used. 
