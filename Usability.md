@@ -11,6 +11,7 @@ In order to produce SDR's, an Encoder is required. There are several Python enco
 
 **UPDATE !!: 6 encoders are now completed: _ScalarEncoder_, _CategoryEncoder_, _CoordinateEncoder_, _GeospatialCoordinateEncoder_, _PassThruEncoder_, and _SparsePassThruEncoder_!**
 
+**NEW UPDATE !!: now _LogEncoder_ too!**
 
 The output of the SpatialPooler is fed into the TemporalPooler which then outputs SDR's representing predicted input of the next inferencing cycle. In order to relate this "prediction" to a result in the context of the input, in some cases a Classifier is used. 
 
