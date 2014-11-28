@@ -9,7 +9,7 @@ The anticipated roadmap is as follows:
 
 **UPDATE !!: 6 encoders are now completed: _ScalarEncoder_, _CategoryEncoder_, _CoordinateEncoder_, _GeospatialCoordinateEncoder_, _PassThruEncoder_, and _SparsePassThruEncoder_!**
 
-**NEW UPDATE !!: now _LogEncoder_ too!**
+**NEW UPDATE !!: now _LogEncoder_ and _MultiEncoder_ too!**
 
 ### Call to Arms: [HTM.java needs you!](http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/2014-November/002819.html)
 
