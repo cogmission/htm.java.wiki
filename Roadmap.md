@@ -1,33 +1,19 @@
 ## On the road again...
 
-## This Page Will Be Updated Today! Exciting Release On The Way!
+** Thanks to a lot of work by the community, HTM.java has now arrived at a milestone in its usability!**
 
-At this point the SpatialPooler can be connected to the TemporalMemory to produce output
-within a given Java project - since those two classes represent the major inference functionality of NuPIC. However, in order to exactly reproduce the convenience of the [Online Prediction Framework](https://github.com/numenta/nupic/wiki/Online-Prediction-Framework), other structures would be needed - and so those are next on the list to be implemented. 
+We are now going to take a look at its overall ease of use. In order to address this we are going to take a look at the Network aspect of NuPIC's component stack. As a result, the road to the future of HTM.java will contain the following:
 
-The anticipated roadmap is as follows:
+1. Network Architecture - As with the Python version of NuPIC, HTM.java needs container constructs to easily assemble layers of components together, as well as insert combinations of components into a single layer. The network idea takes assemblies of core components and chains them together in much the same way as layers are interconnected in the neocortex. This "layering" enables the robustness of predictive outcomes inherent with HTM's.
 
-1.) Create the BaseEncoder and derivative encoders which are currently relevant (since one or two may have become obsolete). The culmination of which should be the GEOSpatialEncoder. For more discussions of these [see here](https://github.com/numenta/nupic/wiki/Encoders)
+2. Swarming - We also need to add the Particle Swarm algorithms which are used to converge on the optimal configuration setup for a given Network architecture's model(s). The current home for the code that will be ported can be found [here](https://github.com/numenta/nupic/tree/master/nupic/swarming) but will be separated out to be used as a standalone algorithmic library.
 
-**UPDATE !!: 6 encoders are now completed: _ScalarEncoder_, _CategoryEncoder_, _CoordinateEncoder_, _GeospatialCoordinateEncoder_, _PassThruEncoder_, and _SparsePassThruEncoder_!**
+<br><br>
+## Of course we still need demos!
 
-**NEW UPDATE !!: now _LogEncoder_ and _MultiEncoder_ too!**
+**The easiest way to contribute! Here are some of the demos for individual components**
 
-### Call to Arms: [HTM.java needs you!](http://lists.numenta.org/pipermail/nupic-hackers_lists.numenta.org/2014-November/002819.html)
-
-2.) Classifiers will then be next on the list which will complete the current hierarchy of functionality. _**Now Started!!**_
-
-3.) Following this, Layer and Regional constructs will be created to coordinate and manage data flow in a given hierarchy.
-
-4.) Then we'll loop around and take a look at what "Research" sensorimotor based new development can be formally pulled in and guide the reshaping of the Java version to a form that reflects the most current theory. For more on the new development see [here](https://github.com/numenta/nupic/wiki/Sensorimotor-Integration)
-
-5.) Swarming. This may be out of order (to be determined later)
-
-6.) Then we'll do an optimization/performance pass over the entire codebase to make it at least as fast as whatever C++ version is available.  (*wink*)
-
-7.) Demos (**Could use immediate collaborative contribution here**; right now to implement the Python examples of direct component usage such as direct SpatialPooler usage examples or TemporalMemory direct usage examples!!)  This would be very useful!
-
-* SpatialPooler examples: [found here](https://github.com/numenta/nupic/tree/master/examples/sp)
+* SpatialPooler examples: **completed!**[found here](https://github.com/numenta/nupic/tree/master/examples/sp)
 * TemporalPooler examples: [found here](https://github.com/numenta/nupic/tree/master/examples/tp)
 
 **For up-to-the-minute tracking of updates, follow:** [#HtmJavaDevUpdates](https://twitter.com/hashtag/HtmJavaDevUpdates?src=hash)
