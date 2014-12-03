@@ -1,3 +1,5 @@
+## This Page Will Be Updated Today! Exciting Release On The Way!
+
 As of today, a great amount of functionality can be derived from the use of the current code. Today the code consists of a complete [SpatialPooler](http://www.cognitionmission.com/nupic/java/doc/org/numenta/nupic/research/SpatialPooler.html) and [TemporalMemory](http://www.cognitionmission.com/nupic/java/doc/org/numenta/nupic/research/TemporalMemory.html), which is all that's required in order to do basic inferencing.
 
 However, the SpatialPooler (the _basic component_ entry point into the CLA model) requires _Sparse Data Representations_(SDR's). Here is some information regarding this topic:<BR>
