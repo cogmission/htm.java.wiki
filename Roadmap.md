@@ -1,6 +1,6 @@
 ## On the road again...
 
-** Thanks to a lot of work by the community, HTM.java has now arrived at a milestone in its usability!**
+**Thanks to a lot of work by the community, HTM.java has now arrived at a milestone in its usability!**
 
 We are now going to take a look at its overall ease of use. In order to address this we are going to take a look at the Network aspect of NuPIC's component stack. As a result, the road to the future of HTM.java will contain the following:
 
