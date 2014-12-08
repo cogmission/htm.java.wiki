@@ -17,6 +17,7 @@ We are now going to take a look at its overall ease of use. In order to address 
 
 * SpatialPooler examples: **completed!**[found here](https://github.com/numenta/nupic/tree/master/examples/sp)
 * TemporalPooler examples: [found here](https://github.com/numenta/nupic/tree/master/examples/tp)
+* There are still a few encoders that need to be ported. [See the list here.](https://github.com/numenta/htm.java/issues)
 
 **For up-to-the-minute tracking of updates, follow:** [#HtmJavaDevUpdates](https://twitter.com/hashtag/HtmJavaDevUpdates?src=hash)
 
