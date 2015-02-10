@@ -10,7 +10,7 @@ Right! :)
 
 HTM.java's new benchmarking package is not the end of the road - it is just the beginning. It is a place to "depart" (using the previously established vernacular). The package can be found in the ["src/jmh/java"](https://github.com/numenta/htm.java/tree/master/src/jmh) directory, and is comprised of 4 classes to start off with:
 
-* [AbstractAlgorithmBenchmark](https://github.com/numenta/htm.java/blob/master/src/jmh/java/org/numenta/nupic/benchmarks/AbstractAlgorithmBenchmark.java) - Base class containing basic setup boilerplate code necessary to initialize the algorithms.
+* [AbstractAlgorithmBenchmark](https://github.com/numenta/htm.java/blob/master/src/jmh/java/org/numenta/nupic/benchmarks/AbstractAlgorithmBenchmark.java) - Base class containing basic setup boilerplate code necessary to initialize the [NuPIC](https://github.com/numenta/nupic) algorithms.
 
 * [SpatialPoolerGlobalInhibitionBenchmark](https://github.com/numenta/htm.java/blob/master/src/jmh/java/org/numenta/nupic/benchmarks/SpatialPoolerGlobalInhibitionBenchmark.java) - Loops through 7 encoded (days of the week) inputs multiple times using the global inhibition parameter of the SpatialPooler set to true. It is *not* a benchmark of a single compute call or "micro benchmark", it is set in place in order to detect crucial changes in performance during builds. (The same goes with the following two benchmarks).
 
