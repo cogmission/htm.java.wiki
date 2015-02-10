@@ -35,6 +35,6 @@ The "0.40" part of the file name may change when new versions of HTM.java are re
 
 The "src/jmh/java" directory was chosen by the author of the jmh gradle plugin as a means of allowing the integration of benchmarks into any project without having to create a separate project directory structure. (Big Kudos to [Cedric Champeau](https://github.com/melix/jmh-gradle-plugin)) Thanks!
 
-In addition, there is a text file located at: [here](https://github.com/numenta/htm.java/tree/master/src/jmh/resources) entitled "jmh_defaults.txt" which lists all the jmh command line flags the gradle plugin supports - for your convenience!
+In addition, there is a text file located [here](https://github.com/numenta/htm.java/tree/master/src/jmh/resources) entitled "jmh_defaults.txt" which lists all the jmh command line flags the gradle plugin supports - for your convenience!
 
 **Happy Benchmarking!**
