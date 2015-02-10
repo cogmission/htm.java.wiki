@@ -1,4 +1,4 @@
-### HTM.java Receives Benchmark Harness!
+### [HTM.java](https://github.com/numenta/htm.java) Receives Benchmark Harness!
 
 They say in order to lead, one must have someplace to go. It's also true that in order to arrive, one must have departed from someplace (duh! :-P). In software optimization, knowing where it is one came from, (and establishing baselines), is a very large part of the battle; and the same things that make [Java](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html) such an attractive and ubiquitous platform, also make it one of the hardest environments to benchmark. 
 
