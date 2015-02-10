@@ -25,7 +25,7 @@ HTM.java's new benchmarking package is not the end of the road - it is just the 
 
 The [build.gradle](https://github.com/numenta/htm.java/blob/master/build.gradle) file, is configured to run the above benchmarks (they only take one minute) during Travis CI, continuous integration builds. 
 
-**_(Fun Fact: The SpatialPooler benchmark is run 1000 times for the "warm up" and 1000 times for the "timing run"; likewise the TemporalPooler is run 45,000 times for each) A lot can happen in one minute!_**
+    **_(Fun Fact: The SpatialPooler benchmark is run 1000 times for the "warm up" and 1000 times for the     "timing run"; likewise the TemporalPooler is run 45,000 times for each) A lot can happen in one minute!_**
 
 These can also be run on the command line using:
 
