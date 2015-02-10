@@ -29,7 +29,7 @@ These can also be run on the command line using:
 
 Human readable results can be found in: "\<git source dir\>/build/reports/jmh/human.txt"**
 
-The jar file created by the "gradle check" command can be found at: "<source dir>/build/libs/htm.java-0.40-jmh.jar". The following command can be executed to simply run the benchmarks **after** "gradle check" has been run **at least once**. 
+The jar file created by the "gradle check" command can be found at: "\<source dir\>/build/libs/htm.java-0.40-jmh.jar". The following command can be executed (from inside the "\<source dir\>/build/libs" directory) to simply run the benchmarks **after** "gradle check" has been run **at least once**. 
 
 * java -jar htm.java-0.40-jmh.jar
 
