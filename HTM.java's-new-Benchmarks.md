@@ -4,6 +4,9 @@ They say in order to lead, one must have someplace to go. It's also true that in
 
 Unlike C, which is a statically compiled language, Java is very dynamic and undergoes very aggressive optimization and runtime profiling while it compiles down to native code on the fly! As such, there are many pitfalls one can come across when benchmarking Java code; which is why [JMH](http://openjdk.java.net/projects/code-tools/jmh/) was chosen for HTM.java's benchmark tool. JMH was developed as part of the OpenJDK project (the incubator Oracle draws from to create their "official" JDK), and while it doesn't make benchmarks infallible, it will help surmount some of the hardest issues benchmarking Java can present (such as accounting for optimizations: see [Loop Unrolling](http://en.wikipedia.org/wiki/Loop_unrolling), [Dead Code Elimination](http://en.wikipedia.org/wiki/Dead_code), and [Escape Analysis](http://en.wikipedia.org/wiki/Escape_analysis))
 
+For more detailed information about benchmarking Java please watch: [the talk by Aleksey Snipilev](http://vimeo.com/78900556), it's a crucial and informative watch.
+
+
 ### Uhm... Back to HTM.java, right?
 
 Right! :) 
