@@ -27,6 +27,8 @@ These can also be run on the command line using:
 * "gradle check" - Will build the sources and then run the benchmark at the end of the build run.
 * "gradle -Pskipbench check" - Will **skip** the benchmark run at the end of the build (for those times when you simply want a quick check of the build).
 
+**Human readable results can be found: "<git source dir>/build/reports/jmh/human.txt"**
+
 The jar file created by the "gradle check" command can be found at: "<source dir>/build/libs/htm.java-0.40-jmh.jar". The following command can be executed to simply run the benchmarks once "gradle check" has been run at least once. 
 
 * java -jar htm.java-0.40-jmh.jar
