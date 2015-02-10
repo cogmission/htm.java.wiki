@@ -32,7 +32,11 @@ The jar file created by the "gradle check" command can be found at: "<source dir
 
 * java -jar htm.java-0.40-jmh.jar
 
-The "0.40" part of the file name may change when new versions of HTM.java are released. In addition, any classes found in the "src/jmh/java" directory will be *automagically* run during "gradle check".
+The "0.40" part of the file name may change when new versions of HTM.java are released. 
+
+### You can contribute too!
+
+In addition, any classes found in the "src/jmh/java" directory will be *automagically* run during "gradle check".
 
 The "src/jmh/java" directory was chosen by the author of the jmh gradle plugin as a means of allowing the integration of benchmarks into any project without having to create a separate project directory structure. (Big Kudos to [Cedric Champeau](https://github.com/melix/jmh-gradle-plugin)) Thanks!
 
