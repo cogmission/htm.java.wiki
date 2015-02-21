@@ -37,13 +37,13 @@ double score = anomalyComputer.compute(currentlyActiveColumns, predictedActiveCo
 
 ```Java
 Map<String, Object> params = new HashMap<>();    
-params.put(KEY_MODE, **_Mode.LIKELIHOOD_**);     
+params.put(KEY_MODE, Mode.LIKELIHOOD);     
 params.put(KEY_USE_MOVING_AVG, true);    
 params.put(KEY_WINDOW_SIZE, 10);    
 params.put(KEY_IS_WEIGHTED, true);    
 
 // Collect timestamp, input value (double), score (double) in a List\<Sample\>    
-List\<Sample\> samples = ...&nbsp;&nbsp;&nbsp;&nbsp;// Where Sample = Sample(timestamp, value, score)    
+List\<Sample\> samples = ...      // Where Sample = Sample(timestamp, value, score)    
 Anomaly an = Anomaly.create(params);    
 AnomalyLikelihoodMetrics metrics = an.estimateAnomalyLikelihoods(samples, 10, 0);    
     
@@ -53,7 +53,7 @@ AnomalyLikelihoodMetrics metrics = an.estimateAnomalyLikelihoods(samples, 10, 0)
 
 **To update the anomaly computer with new Samples, call:**    
 ```Java
-AnomalyLikelihoodMetrics metrics2 = an.updateAnomalyLikelihoods(\<new samples\>, **metrics.getParams()**);    
+AnomalyLikelihoodMetrics metrics2 = an.updateAnomalyLikelihoods(\<new samples\>, metrics.getParams());    
 ``` 
 
 #### For more information regarding usage, please see the [tests](https://github.com/numenta/htm.java/tree/master/src/test/java/org/numenta/nupic/algorithms).    
