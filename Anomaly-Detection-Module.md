@@ -8,8 +8,37 @@ So as a result we now have a major piece of functionality added to the ["Algorit
 
 There are 3 explicit modes in which anomaly functionality can be used:
 
-<blockquote>
-<ol>
-<li> **Static call to obtain anomaly score**</li>
-</ol>
-</blockquote>
+> 1. **Static call to obtain anomaly score.**  
+>    **Ex.**  
+>     
+>        int[] currentlyActiveColumns = { 3, 5, 7 };    // Array containing col indexes    
+>        int[] predictedActiveColumns = { 2, 5, 6 };       
+>        double score = Anomaly.computeRawAnomalyScore(currentlyActiveColumns, predictedActiveColumns);     
+
+> 1. **Factory instantiation of Anomaly instance.**    
+>    **Ex.**    
+>     
+>        Map<String, Object> params = new HashMap<>();    
+>        params.put(KEY_MODE, Mode.PURE);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// May be Mode.LIKELIHOOD or Mode.WEIGHTED    
+>        params.put(KEY_USE_MOVING_AVG, true);&nbsp;&nbsp;&nbsp;&nbsp;// Instructs the Anomaly class to compute moving  average    
+>        params.put(KEY_WINDOW_SIZE, 10);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// #of inputs over which to compute the moving average    
+>        params.put(KEY_IS_WEIGHTED, true);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Use a weighted moving average or not     
+>    
+>        Anomaly anomalyComputer = Anomaly.create(params);    
+>        double score = anomalyComputer.compute(currentlyActiveColumns, predictedActiveColumns, 0, 0);     
+    
+> 1. **Likelihood Prediction**    
+>    **Ex.**    
+>    
+>        Map<String, Object> params = new HashMap<>();    
+>        params.put(KEY_MODE, Mode.LIKELIHOOD);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// May be Mode.PURE or Mode.WEIGHTED    
+>        params.put(KEY_USE_MOVING_AVG, true);    
+>        params.put(KEY_WINDOW_SIZE, 10);    
+>        params.put(KEY_IS_WEIGHTED, true);    
+>    
+>        Anomaly anomalyComputer = Anomaly.create(params);    
+
+
+
+
+  
