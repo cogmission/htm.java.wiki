@@ -4,5 +4,12 @@ As part of the Network API development effort, it was decided that the productio
 
 So as a result we now have a major piece of functionality added to the ["Algorithms" package](https://github.com/numenta/htm.java/tree/master/src/main/java/org/numenta/nupic/algorithms) which contains the classes organized around CLA Classification.
 
-### Usage
+#### Usage
 
+There are 3 explicit modes in which anomaly functionality can be used:
+
+<blockquote>
+<ol>
+<li> **Static call to obtain anomaly score**</li>
+</ol>
+</blockquote>
