@@ -36,7 +36,10 @@ There are 3 explicit modes in which anomaly functionality can be used:
 >        params.put(KEY_WINDOW_SIZE, 10);    
 >        params.put(KEY_IS_WEIGHTED, true);    
 >    
->        Anomaly anomalyComputer = Anomaly.create(params);    
+>        // Collect timestamp, input value (double), score (double) in a List\<Sample\>    
+>        List\<Sample\> samples = ...    
+>        Anomaly an = Anomaly.create(params);    
+>        AnomalyLikelihoodMetrics metrics = an.estimateAnomalyLikelihoods(samples, 10, 0);    
 
 
 
