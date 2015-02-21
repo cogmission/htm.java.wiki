@@ -49,7 +49,8 @@ There are 3 explicit modes in which anomaly functionality can be used:
 
 #### For more information regarding usage, please see the [tests](https://github.com/numenta/htm.java/tree/master/src/test/java/org/numenta/nupic/algorithms).    
 
-For updates on the new Network API package development, monitor [#HtmJavaDevUpdates](https://twitter.com/hashtag/HtmJavaDevUpdates?src=hash)
+Be sure and keep up on the new Network API package development, monitor [#HtmJavaDevUpdates](https://twitter.com/hashtag/HtmJavaDevUpdates?src=hash)    
+
 
 
   
