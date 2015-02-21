@@ -22,7 +22,7 @@ double score = Anomaly.computeRawAnomalyScore(currentlyActiveColumns, predictedA
 
 ```Java
 Map<String, Object> params = new HashMap<>();    
-params.put(KEY_MODE, **_Mode.PURE_**);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// May be Mode.LIKELIHOOD    
+params.put(KEY_MODE, Mode.PURE);      // May be Mode.LIKELIHOOD    
 params.put(KEY_USE_MOVING_AVG, true);    
 params.put(KEY_WINDOW_SIZE, 10);    
 params.put(KEY_IS_WEIGHTED, true);    
