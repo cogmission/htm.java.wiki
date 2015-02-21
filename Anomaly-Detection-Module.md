@@ -40,9 +40,16 @@ There are 3 explicit modes in which anomaly functionality can be used:
 >        List\<Sample\> samples = ...&nbsp;&nbsp;&nbsp;&nbsp;// Where Sample = Sample(timestamp, value, score)    
 >        Anomaly an = Anomaly.create(params);    
 >        AnomalyLikelihoodMetrics metrics = an.estimateAnomalyLikelihoods(samples, 10, 0);    
+>        // Above **AnomalyLikelihoodMetrics** contains many statistical goodies.    
+>    
+>        **To update the anomaly computer with new Samples, call:**    
+>    
+>        AnomalyLikelihoodMetrics metrics2 = an.updateAnomalyLikelihoods(\<new samples\>, **metrics.getParams()**);    
+>    
 
+#### For more information regarding usage, please see the [tests](https://github.com/numenta/htm.java/tree/master/src/test/java/org/numenta/nupic/algorithms).    
 
-
+For updates on the new Network API package development, monitor 
 
 
   
