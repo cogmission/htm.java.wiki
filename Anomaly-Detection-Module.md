@@ -15,11 +15,11 @@ There are 3 explicit modes in which anomaly functionality can be used:
 >        int[] predictedActiveColumns = { 2, 5, 6 };       
 >        double score = Anomaly.computeRawAnomalyScore(currentlyActiveColumns, predictedActiveColumns);     
 
-> 1. **Factory instantiation of Anomaly instance.**    
+> 1. **Factory instantiation of Anomaly instance. (Mode.PURE)**    
 >    **Ex.**    
 >     
 >        Map<String, Object> params = new HashMap<>();    
->        params.put(KEY_MODE, Mode.PURE);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// May be Mode.LIKELIHOOD    
+>        params.put(KEY_MODE, **_Mode.PURE_**);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// May be Mode.LIKELIHOOD    
 >        params.put(KEY_USE_MOVING_AVG, true);&nbsp;&nbsp;&nbsp;&nbsp;// Instructs the Anomaly class to compute moving  average    
 >        params.put(KEY_WINDOW_SIZE, 10);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// #of inputs over which to compute the moving average    
 >        params.put(KEY_IS_WEIGHTED, true);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Use a weighted moving average or not     
@@ -27,11 +27,11 @@ There are 3 explicit modes in which anomaly functionality can be used:
 >        Anomaly anomalyComputer = Anomaly.create(params);    
 >        double score = anomalyComputer.compute(currentlyActiveColumns, predictedActiveColumns, 0, 0);     
     
-> 1. **Likelihood Prediction**    
+> 1. **Factory instantiation of Anomaly instance. (Mode.LIKELIHOOD)**    
 >    **Ex.**    
 >    
 >        Map<String, Object> params = new HashMap<>();    
->        params.put(KEY_MODE, Mode.LIKELIHOOD);     
+>        params.put(KEY_MODE, **_Mode.LIKELIHOOD_**);     
 >        params.put(KEY_USE_MOVING_AVG, true);    
 >        params.put(KEY_WINDOW_SIZE, 10);    
 >        params.put(KEY_IS_WEIGHTED, true);    
