@@ -39,7 +39,9 @@ There are 3 explicit modes in which anomaly functionality can be used:
 >        // Collect timestamp, input value (double), score (double) in a List\<Sample\>    
 >        List\<Sample\> samples = ...&nbsp;&nbsp;&nbsp;&nbsp;// Where Sample = Sample(timestamp, value, score)    
 >        Anomaly an = Anomaly.create(params);    
+>    
 >        AnomalyLikelihoodMetrics metrics = an.estimateAnomalyLikelihoods(samples, 10, 0);    
+>    
 >        // Above **AnomalyLikelihoodMetrics** contains many statistical goodies.    
 >    
 >        **To update the anomaly computer with new Samples, call:**    
