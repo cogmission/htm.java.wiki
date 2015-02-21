@@ -1,3 +1,0 @@
-## Anomaly Detection / Anomaly Likelihood functionality added!
-
-As part of the Network API development effort, it was decided that the production of a [Java™](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html) version of the Python [NuPIC Network API Demo(s)](https://github.com/numenta/nupic/tree/master/examples/network) would be the product which validates its thoroughness and level of completion.
