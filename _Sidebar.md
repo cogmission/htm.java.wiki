@@ -4,4 +4,4 @@
 * [Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
 * [Browse Java Docs](http://numenta.org/docs/htm.java)
 * [Eclipse (_Dev Setup_)](https://github.com/numenta/htm.java/wiki/Eclipse-Setup-Tips)
-* [Anomaly Detection & Anomaly Prediction - Usage Guide](https://github.com/numenta/htm.java/wiki/Anomaly-Detection-Module)
+* [Anomaly Prediction - Usage Guide](https://github.com/numenta/htm.java/wiki/Anomaly-Detection-Module)
