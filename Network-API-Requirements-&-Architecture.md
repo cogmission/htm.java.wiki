@@ -10,10 +10,10 @@ A **"Network"** in this context is a collection of wrapper elements (Node?) whic
 
 As part of the effort to provide NuPIC functionality in the [Java™](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html) language, there is a clear need for a "Network" level interface to the NuPIC algorithmic components. The intention of the Network is to make it easier to fully describe an assembly of algorithmic components; specify their configuration details; execute a process flow and monitor its behavior and state. It should also provide a clear and easy means of integration into the end-user's application. Additionally, it should not exemplify any "personality" of its own, and should intuitively meet the developer's expectations and should transparently and easily be queried for the applicable parts of its internal state. Stated in itemized form (Excerpted from [Python Architectural Document](https://github.com/numenta/nupic/wiki/NuPIC-Architecture)\):
 
-> 1. Provide all essential functionality for using HTM Networks, but no more. Any additional functionality is to be provided by end-user libraries.
-> 2. Excellent performance - The Network Engine should add negligible overhead.
-> 3. Easy to understand and use. The API should be consistent and easy to learn; it should not use fancy or obscure language features.
-> 4. Clean architecture and transparent behavior.
-> 5. Easy to add support for new algorithms - (Modular architecture for algorithms; should isolate algorithm developers from needing to know much about Network Engine internals)
+1. Provide all essential functionality for using HTM Networks, but no more. Any additional functionality is to be provided by end-user libraries.
+1. Excellent performance - The Network Engine should add negligible overhead.
+1. Easy to understand and use. The API should be consistent and easy to learn; it should not use fancy or obscure language features.
+1. Clean architecture and transparent behavior.
+1. Easy to add support for new algorithms - (Modular architecture for algorithms; should isolate algorithm developers from needing to know much about Network Engine internals)
 
 
