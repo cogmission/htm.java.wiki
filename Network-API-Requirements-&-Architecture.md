@@ -13,3 +13,7 @@ As part of the effort to provide NuPIC functionality in the [Java™](http://www
 > 1. Provide all essential functionality for using HTM Networks, but no more. Any additional functionality is to be provided by end-user libraries.
 > 2. Excellent performance - The Network Engine should add negligible overhead.
 > 3. Easy to understand and use. The API should be consistent and easy to learn; it should not use fancy or obscure language features.
+> 4. Clean architecture and transparent behavior.
+> 5. Easy to add support for new algorithms - (Modular architecture for algorithms; should isolate algorithm developers from needing to know much about Network Engine internals)
+
+
