@@ -16,4 +16,32 @@ As part of the effort to provide NuPIC functionality in the [Java™](http://www
 1. Clean architecture and transparent behavior.
 1. Easy to add support for new algorithms - (Modular architecture for algorithms; should isolate algorithm developers from needing to know much about Network Engine internals)
 
+### Proposed Architecture
+
+##### (i) Object Model
+
+* Network    
+
+    As in the Python version, "[The] Network is the "root" object in the Network Engine. All other objects are contained within a Network object, either directly or indirectly." As in the Python version, the "Network" will also be a container of "Regions", but its serialization will be direct, and all to a single JSON file. The external API will also be a bit more simplified. There will simply be add methods as such implemented in **_Fluent style_** for convenience: 
+``` Java   
+        Network.create(Parameters) // Returns a Region. Parameters, same as when creating SP or TM
+            .add(Sensor)           // Adds a Sensor node - described below. Returns the Region
+            .add(Encoder.create()
+                .add(Multi, Category, Scalar)          // Adds an Encoder, returning the Encoder
+            )                      // Returns the Region
+            .add(SP)               // Adds the SpatialPooler, returns the Region
+            .add(TM)               // Adds the TemporalMemory, returns the Region
+            .add(Classifier)       // Adds the Classifier, returns the Region
+            .add(Anomaly)          // Adds the Anomaly calculator, returns the Region
+            .connect(Region)     // Connects input Region, returns the Region
+            .connect(Region);    // Connects another input Region, returns the Region ";" marks termination
+```
+_The above leaves out checks such as exceptions thrown due to Regions with added Sensors not being able to add input Regions underneath them - but this is just a rough idea of how the Fluent assembly will be achieved. Also, some **add()** methods may have additional parameters._    
+
+* Region
+    These are the major building blocks, and arguments for the **Network.add()** methods and the **Region.connect()** methods. 
+
+###### NOTE: All constructs such as Nodes (mentioned below) or anything supporting "linking" will be internal and hidden from the API user.
+
+* Node
 
