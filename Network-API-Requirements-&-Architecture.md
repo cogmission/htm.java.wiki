@@ -16,6 +16,8 @@ As part of the effort to provide NuPIC functionality in the [Java™](http://www
 1. Clean architecture and transparent behavior.
 1. Easy to add support for new algorithms - (Modular architecture for algorithms; should isolate algorithm developers from needing to know much about Network Engine internals)
 
+***
+
 ### Proposed Architecture
 
 ##### (i) Object Model
@@ -46,4 +48,21 @@ _The above leaves out checks such as exceptions thrown due to Regions with added
 ###### NOTE: All constructs such as Nodes (mentioned below) or anything supporting "linking" will be internal and hidden from the API user.
 
 * **Node**        
-    "Hidden" from the user and exists internally only, and is created to hold each algorithmic component separately with generic input and output handling. 
+    "Hidden" from the user and exists internally only, and is created to hold each algorithmic component separately with generic input and output handling - **_with the exception of "Sensors" (mentioned above)_**
+
+    It is anticipated that Sensors will be special nodes that can be instantiated and configured to specify a _DataSource_ of some kind (i.e. File, DB connection, URL). The implementation details are not specifically known at this time, and will work themselves out.
+
+***
+
+### Persistence / Reification
+
+As described above, the Network will be serializable via a call to **_Network.toJson()_** which will output a String which can be output to a JSON file or manipulated in memory by the user. At deserialization, the Network shall be fully operational and will resume execution starting from the state at which it was saved.
+
+### Running a Network
+
+It is envisioned that a given Network will be able to be run in two modes:
+
+1. **Manual Mode** - Where Network.run() will be called repeatedly from an externally (user managed) loop. This way the user will have fine grained control over the operation at each iteration.
+
+2. **Automatic Mode** - Where the Network will run until stop is called on it or until the Sensor nodes detect the termination of input data.
+
