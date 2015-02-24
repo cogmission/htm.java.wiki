@@ -40,7 +40,7 @@ As part of the effort to provide NuPIC functionality in the [Java™](http://www
         .connect(Region)           // Connects input Region, returns the Region
         .connect(Region);          // Connects another input Region, returns the Region ";" marks termination
 ```
-_The above leaves out checks such as exceptions thrown due to Regions with added Sensors not being able to add input Regions underneath them - but this is just a rough idea of how the Fluent assembly will be achieved. Also, some **add()** methods may have additional parameters._    
+_The above leaves out checks such as exceptions thrown due to Regions with added Sensors not being able to add input Regions underneath them (i.e. the "connect()" calls above would throw an Exception at runtime because a sensor has already been added indicating that the node is at the bottom) - but this is just a rough idea of how the Fluent assembly will be achieved. Also, some **add()** methods may have additional parameters._    
 
 * **Region**    
     These are the major building blocks, and arguments for the **Network.add()** methods and the **Region.connect()** methods. Execution order will be handled internally via the containment hierarchy implied by the user's call to the relative **_"Region.connect()"_** methods.
