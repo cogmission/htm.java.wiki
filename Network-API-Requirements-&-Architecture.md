@@ -68,4 +68,4 @@ It is envisioned that a given Network will be able to be run in three modes:
 
 2. **Automatic Mode** - Where the Network will run until stop is called on it or until the Sensor nodes detect the termination of input data. **(Pulls data via the Sensor(s))**
 
-3. **Reactive Mode** - Where the user can call **_input()_** with data on a sensor(s) which will cause the chained execution of the rest of the network. This will have a **_FRP push mode_** and will be executed using [RxJava - Reactive Extensions for Java](http://reactivex.io/documentation/observable.html)
+3. **Reactive Mode** - Where the user can call **_input()_** with data on a sensor(s) which will cause the chained execution of the rest of the network. Or data can be pushed in and "reacted" to whenever the Sensors push data through the Network. This will have a **_FRP push mode_** and will be executed using [RxJava - Reactive Extensions for Java](http://reactivex.io/documentation/observable.html)
