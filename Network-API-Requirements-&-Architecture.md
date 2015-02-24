@@ -40,7 +40,7 @@ As part of the effort to provide NuPIC functionality in the [Java™](http://www
         .connect(Region)           // Connects input Region, returns the Region
         .connect(Region);          // Connects another input Region, returns the Region ";" marks termination
 ```
-**EDIT: The above "Parameters" argument to Network, should probably be on the create method of "Region" as in "n.createRegion(Parameters)"?**
+**EDIT: The above "Parameters" argument to Network, should probably be on the create method of "Region" as in "n.createRegion(Parameters)", or maybe Parameters at the network level can establish defaults which are inherited and overridden at the "Region" level?**
 
 _The above leaves out checks such as exceptions thrown due to Regions with added Sensors not being able to add input Regions underneath them (i.e. the "connect()" calls above would throw an Exception at runtime because a sensor has already been added indicating that the node is at the bottom) - but this is just a rough idea of how the Fluent assembly will be achieved. Also, some **add()** methods may have additional parameters._    
 
