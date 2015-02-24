@@ -27,7 +27,9 @@ As part of the effort to provide NuPIC functionality in the [Java™](http://www
         Network.create(Parameters) // Returns a Region. Parameters, same as when creating SP or TM
             .add(Sensor)           // Adds a Sensor node - described below. Returns the Region
             .add(Encoder.create()
-                .add(Multi, Category, Scalar)          // Adds an Encoder, returning the Encoder
+                .addMulti(Multi)   // Adds a MultiEncoder, returning the Encoder (Multi)
+                .add(Category)     // Adds an Encoder, returning the Encoder
+                .add(Scalar)       // Adds an Encoder, returning the Encoder
             )                      // Returns the Region
             .add(SP)               // Adds the SpatialPooler, returns the Region
             .add(TM)               // Adds the TemporalMemory, returns the Region
@@ -45,4 +47,3 @@ _The above leaves out checks such as exceptions thrown due to Regions with added
 
 * **Node**        
     "Hidden" from the user and exists internally only, and is created to hold each algorithmic component separately with generic input and output handling. 
-
