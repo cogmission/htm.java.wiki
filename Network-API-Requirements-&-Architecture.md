@@ -58,6 +58,8 @@ _The above leaves out checks such as exceptions thrown due to Regions with added
 
 As described above, the Network will be serializable via a call to **_Network.toJson()_** which will output a String which can be output to a JSON file or manipulated in memory by the user. At deserialization, the Network shall be fully operational and will resume execution starting from the state at which it was saved.
 
+***
+
 ### Running a Network
 
 It is envisioned that a given Network will be able to be run in two modes:
@@ -65,4 +67,3 @@ It is envisioned that a given Network will be able to be run in two modes:
 1. **Manual Mode** - Where Network.run() will be called repeatedly from an externally (user managed) loop. This way the user will have fine grained control over the operation at each iteration.
 
 2. **Automatic Mode** - Where the Network will run until stop is called on it or until the Sensor nodes detect the termination of input data.
-
