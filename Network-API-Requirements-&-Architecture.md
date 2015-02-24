@@ -26,7 +26,7 @@ As part of the effort to provide NuPIC functionality in the [Java™](http://www
 
     As in the Python version, "[The] Network is the "root" object in the Network Engine. All other objects are contained within a Network object, either directly or indirectly." As in the Python version, the "Network" will also be a container of "Regions", but its serialization will be direct, and all to a single JSON file. The external API will also be a bit more simplified. There will simply be add methods as such implemented in **_Fluent style_** for convenience: 
 ``` Java   
-        Network.create(Parameters) // Returns a Region. Parameters, same as when creating SP or TM
+        Network.create(Parameters) // Returns a Network. Parameters, same as when creating SP or TM
             .add(Sensor)           // Adds a Sensor node - described below. Returns the Region
             .add(Encoder.create()
                 .addMulti(Multi)   // Adds a MultiEncoder, returning the Encoder (Multi)
