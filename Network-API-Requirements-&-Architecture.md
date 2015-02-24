@@ -62,8 +62,10 @@ As described above, the Network will be serializable via a call to **_Network.to
 
 ### Running a Network
 
-It is envisioned that a given Network will be able to be run in two modes:
+It is envisioned that a given Network will be able to be run in three modes:
 
 1. **Manual Mode** - Where Network.run() will be called repeatedly from an externally (user managed) loop. This way the user will have fine grained control over the operation at each iteration.
 
 2. **Automatic Mode** - Where the Network will run until stop is called on it or until the Sensor nodes detect the termination of input data.
+
+3. **Reactive Mode** - Where the user can call **_input()_** with data on a sensor(s) which will cause the chained execution of the rest of the network. This will have a FRP push mode and will be executed using [RxJava - Reactive Extensions for Java](http://reactivex.io/documentation/observable.html)
