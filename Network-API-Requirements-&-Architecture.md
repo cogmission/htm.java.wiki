@@ -20,7 +20,7 @@ As part of the effort to provide NuPIC functionality in the [Java™](http://www
 
 ##### (i) Object Model
 
-* Network    
+* **Network**    
 
     As in the Python version, "[The] Network is the "root" object in the Network Engine. All other objects are contained within a Network object, either directly or indirectly." As in the Python version, the "Network" will also be a container of "Regions", but its serialization will be direct, and all to a single JSON file. The external API will also be a bit more simplified. There will simply be add methods as such implemented in **_Fluent style_** for convenience: 
 ``` Java   
@@ -38,10 +38,11 @@ As part of the effort to provide NuPIC functionality in the [Java™](http://www
 ```
 _The above leaves out checks such as exceptions thrown due to Regions with added Sensors not being able to add input Regions underneath them - but this is just a rough idea of how the Fluent assembly will be achieved. Also, some **add()** methods may have additional parameters._    
 
-* Region
-    These are the major building blocks, and arguments for the **Network.add()** methods and the **Region.connect()** methods. 
+* **Region**    
+    These are the major building blocks, and arguments for the **Network.add()** methods and the **Region.connect()** methods. Execution order will be handled internally via the containment hierarchy implied by the user's call to the relative **_"Region.connect()"_** methods.
 
 ###### NOTE: All constructs such as Nodes (mentioned below) or anything supporting "linking" will be internal and hidden from the API user.
 
-* Node
+* **Node**        
+    "Hidden" from the user and exists internally only, and is created to hold each algorithmic component separately with generic input and output handling. 
 
