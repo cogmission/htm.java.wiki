@@ -33,8 +33,8 @@ As part of the effort to provide NuPIC functionality in the [Java™](http://www
             .add(TM)               // Adds the TemporalMemory, returns the Region
             .add(Classifier)       // Adds the Classifier, returns the Region
             .add(Anomaly)          // Adds the Anomaly calculator, returns the Region
-            .connect(Region)     // Connects input Region, returns the Region
-            .connect(Region);    // Connects another input Region, returns the Region ";" marks termination
+            .connect(Region)       // Connects input Region, returns the Region
+            .connect(Region);      // Connects another input Region, returns the Region ";" marks termination
 ```
 _The above leaves out checks such as exceptions thrown due to Regions with added Sensors not being able to add input Regions underneath them - but this is just a rough idea of how the Fluent assembly will be achieved. Also, some **add()** methods may have additional parameters._    
 
