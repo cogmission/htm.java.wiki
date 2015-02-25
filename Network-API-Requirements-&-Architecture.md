@@ -1,6 +1,6 @@
 ## Network API Requirements & Architecture
 
-This document describes essential goals and structural elements required for the Java version of the Network API for NuPIC (Numenta Platform for Intelligent Computing). It is offered as an open outline for discussion and "whiteboard" for illustrating the resolutions decided upon by the participating audience - as well as a final description of the product to be delivered.
+This document describes essential goals and structural elements required for the Java version of the Network API for [NuPIC](http://numenta.org) (Numenta Platform for Intelligent Computing). It is offered as an open outline for discussion and "whiteboard" for illustrating the resolutions decided upon by the participating audience - as well as a final description of the product to be delivered.
 
 ### Background
 
