@@ -5,3 +5,4 @@
 * [Browse Java Docs](http://numenta.org/docs/htm.java)
 * [Eclipse (_Dev Setup_)](https://github.com/numenta/htm.java/wiki/Eclipse-Setup-Tips)
 * [Anomaly Prediction](https://github.com/numenta/htm.java/wiki/Anomaly-Detection-Module)
+* [Test Coverage Reports](https://coveralls.io/jobs/4164658)
