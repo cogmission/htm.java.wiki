@@ -12,10 +12,10 @@ If you have Eclipse already setup, you can skip step 1 and 2.
 
 2.) Setup your workspace - Eclipse's concept for a container directory that contains project information relevant to the work you're doing. Give your workspace a name.
 
-3.) Install Gradle - Nothing to do with Eclipse (yet). This is a system install and you will end up installing both Gradle as a separate tool and the Gradle plugin, information can be found [here](https://gradle.org/downloads/) .  Confirm that Gradle is installed correctly by going to your "terminal" or command line and typing "gradle check" from just inside the htm.java directory. You should see the the project build and tests run and finish with a "success" message.  
+3.) Install Gradle - Nothing to do with Eclipse (yet). This is a system install and you will end up installing both Gradle as a separate tool and the Gradle plugin, information can be found [here](https://gradle.org/downloads/) .  Confirm that Gradle is installed correctly by going to your "terminal" or command line and typing "gradle -Pskipbench check" from just inside the htm.java directory. You should see the the project build and tests run and finish with a "success" message.  
 If instead, you get following error (for example, in Windows)
 ```   
-C:\Users\XYZ\Documents\GitHub\htm.java>gradle check
+C:\Users\XYZ\Documents\GitHub\htm.java>gradle -Pskipbench check
 'gradle' is not recognized as an internal or external command,
 operable program or batch file.
 ```
@@ -27,9 +27,9 @@ and with this command in Windows
 ```
 C:\Users\XYZ\Documents\GitHub\htm.java>set PATH=C:\Program Files\gradle-2.4\bin;%PATH%
 ```
-If when executing "gradle check" command once again, you`ll get following error
+If when executing "gradle -Pskipbench check" command once again, you`ll get following error
 ```
-C:\Users\XYZ\Documents\GitHub\htm.java>gradle check
+C:\Users\XYZ\Documents\GitHub\htm.java>gradle -Pskipbench check
 :compileJava FAILED
 
 FAILURE: Build failed with an exception.
@@ -56,7 +56,7 @@ C:\Users\XYZ\Documents\GitHub\htm.java>set JAVA_HOME=C:\Program Files\Java\jre1.
 ```
 If everything went right you`ll get this output
 ```
-C:\Users\XYZ\Documents\GitHub\htm.java>gradle check
+C:\Users\XYZ\Documents\GitHub\htm.java>gradle -Pskipbench check
 :compileJavaNote: C:\Users\XYZ\Documents\GitHub\htm.java\src\main\java\org\numenta\nupic
 
 \util\SparseObjectMatrix.java uses unchecked or unsafe operations.
