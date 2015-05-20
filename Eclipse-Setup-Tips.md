@@ -57,23 +57,14 @@ C:\Users\XYZ\Documents\GitHub\htm.java>set JAVA_HOME=C:\Program Files\Java\jre1.
 If everything went right you`ll get this output
 ```
 C:\Users\XYZ\Documents\GitHub\htm.java>gradle -Pskipbench check
-:compileJavaNote: C:\Users\XYZ\Documents\GitHub\htm.java\src\main\java\org\numenta\nupic
-
-\util\SparseObjectMatrix.java uses unchecked or unsafe operations.
-Note: Recompile with -Xlint:unchecked for details.
-
+:compileJava UP-TO-DATE
 :processResources UP-TO-DATE
-:classes
-:compileTestJava
-:processTestResources
-:testClasses
+:classes UP-TO-DATE
+:compileTestJava UP-TO-DATE
+:processTestResources UP-TO-DATE
+:testClasses UP-TO-DATE
 :test
-:checkwarning: Supported source version 'RELEASE_6' from annotation processor 'org.openjdk.jmh.generators.BenchmarkProcessor' less than -source '1.8'
-Note: Some input files use unchecked or unsafe operations.
-Note: Recompile with -Xlint:unchecked for details.
-1 warning
-No matching benchmarks. Miss-spelled regexp?
-Use EXTRA verbose mode to debug the pattern matching.
+:check
 
 BUILD SUCCESSFUL
 ``` 
