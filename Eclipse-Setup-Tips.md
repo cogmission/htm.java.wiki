@@ -71,11 +71,11 @@ BUILD SUCCESSFUL
 
 4.) Open Eclipse in your newly created workspace, and install the Gradle plugin. Click on the top menu bar "Help > Eclipse Marketplace". In the search field type Gradle, and hit ```<enter>```. Look for **Gradle Integration for Eclipse (4.4) 3.6.4.RELEASE** plugin, that worked well lately.   
 
-![Import Git](images/gradle_plugin.png)  
+![Gradle plugin-Andrei](http://www.metaware.us/images/gradle_plugin.png)  
 
 5.) Import your project **as a Git Project**. From the top menu in Eclipse, choose "File > Import...", then choose "Git > Projects from Git" ... hit next.
 
-![](images/eclipse-1.png)
+![Import Git](images/eclipse-1.png)
 
 ...then choose "Existing local repository"
 
@@ -91,11 +91,11 @@ BUILD SUCCESSFUL
 
 6.) Now setup your build path. Right-click on your project root in the "Package Explorer" tab and choose "Properties" at the bottom of the menu. On the next dialog, click "Java Build Path" and then add two source directories (from the "Source" tab) to your path by clicking "Add Folder..." twice and selecting a.) src/main/java,  b.) src/test/java, c.) src/jmh/java as shown below:
 
-![](images/eclipse-5.png)
+![Update-Andrei](http://www.metaware.us/images/eclipse-5.png)
 
 ... Add the libs/jars to the path. Right click on your project root and at the bottom of the menu click "Properties" again. From the "Libraries" tab, click on "Add JARs" - navigate to "libs" and select all the jars (hold down the <shift> key and select each and every jar). as seen below:
 
-![](images/eclipse-6.png)
+![Update-Andrei](http://www.metaware.us/images/eclipse-6.png)
 
 This will allow you to build the project! :-)
 
