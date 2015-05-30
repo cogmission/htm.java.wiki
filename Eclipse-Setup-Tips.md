@@ -52,7 +52,7 @@ export JAVA_HOME=`/usr/libexec/java_home -v1.8*`
 ```
 and with this command in Windows
 ```
-C:\Users\XYZ\Documents\GitHub\htm.java>set JAVA_HOME=C:\Program Files\Java\jre1.8.0_25
+C:\Users\XYZ\Documents\GitHub\htm.java>set JAVA_HOME=C:\Program Files\Java\jre1.8.0_45
 ```
 If everything went right you`ll get this output
 ```
