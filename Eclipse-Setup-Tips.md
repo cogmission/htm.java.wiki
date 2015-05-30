@@ -73,10 +73,9 @@ BUILD SUCCESSFUL
 
 ![Gradle plugin-Andrei](http://www.metaware.us/images/gradle_plugin.png)  
 
-
 5.) Import your project **as a Git Project**. From the top menu in Eclipse, choose "File > Import...", then choose "Git > Projects from Git" ... hit next.
 
-![](https://cloud.githubusercontent.com/assets/2585159/7899031/15b6e074-06e2-11e5-96a9-4b3e6ec1cc6d.png)
+![Import Git](images/eclipse-1.png)
 
 ...then choose "Existing local repository"
 
