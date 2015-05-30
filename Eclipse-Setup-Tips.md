@@ -71,7 +71,7 @@ BUILD SUCCESSFUL
 
 4.) Open Eclipse in your newly created workspace, and install the Gradle plugin. Click on the top menu bar "Help > Eclipse Marketplace". In the search field type Gradle, and hit ```<enter>```. Look for **Gradle Integration for Eclipse (4.4) 3.6.4.RELEASE** plugin, that worked well lately.   
 
-![Gradle plugin-Andrei](http://www.metaware.us/images/gradle_plugin.png)  
+![](https://cloud.githubusercontent.com/assets/2585159/7899031/15b6e074-06e2-11e5-96a9-4b3e6ec1cc6d.png)
 
 5.) Import your project **as a Git Project**. From the top menu in Eclipse, choose "File > Import...", then choose "Git > Projects from Git" ... hit next.
 
