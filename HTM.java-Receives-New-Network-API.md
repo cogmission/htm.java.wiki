@@ -1,3 +1,5 @@
+Greetings Earthlings! (...and otherwise affiliated!) :-)
+
 We're _[ insert understatement here ]_ "_**excited**_?" to announce the completion of the Network API **(NAPI)** for the [Java™](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html) port of NuPIC. This addition to HTM.java will usher in a whole new realm of possibilities for application integration and for streaming data applications.
 
 **Stream of consciousness you say? Maybe someday... :-)** For now let us be content with easy integration of Numenta's learning, prediction, and anomaly detection algorithms into new forward-thinking Java applications; distributed data applications; and enterprise ecosystems.
@@ -46,3 +48,4 @@ Think about it...
 Additionally, because at all levels (except the bottom input level), _**Inference**_ objects are passed between components, layers and regions; RxJava Observables can be obtained at any point in the hierarchy, and subscribed to to receive output data --or-- they can be combined, operated upon and manipulated in Map-Reduce form! **How exciting is that? 
 
 > _**This means that you can take output from any point and operate on it (combine, zip, merge, delay etc.) in your own applications using RxJava idioms!**_
+
