@@ -1,5 +1,7 @@
 This is a brief summary of components within a network together with a brief discussion of their usage. Let's list them to get an understanding of what the api is doing underneath - (from bottom to top):  
 
+* **Parameters** - Settings containers used as arguments to the _**Network.create()**_ methods. The "harness" classes help to keep the code concise by offloading parameter configuration to another general class. These may or may not be configured to your liking, and are used for demonstration purposes here.
+
 * **ResourceLocator** - Used to locate resources on the classpath such as files or even files in Jars! It provides a virtual resource link to the Sensor. This is very useful, but does have room for improvement/enhancement (**hint**) :-)
 
 * **Sensor** - Contains 3 flavors: _**FileSensor**_, _**URLSensor**_, _**ObservableSensor**_. These specify different ways to connect to data and submit input into a network.
@@ -21,4 +23,4 @@ alterParameter(KEY.AUTO_CLASSIFY, Boolean.TRUE)
 
 * **Layer** - Created by a factory method of _**Network**_, this is a network specific construct which is the container for all algorithms. Layers **are** the structure or allegory for the physical layers found in the neocortex. Layers contain the columns and cells discretely used by its configured algorithms (meaning two layers must be specifically configured to share columns, cells or _**Connections**_ objects - which is possible). Multiple _**Layers**_ may be connected together within a given _**Region**_.
 
-* **Regions** - Also created by a factory method of _**Network**_, and is the container of _**Layers**_. Networks can contain multiple Regions which in turn (as stated above), can contain multiple Layers.
+* **Region** - Also created by a factory method of _**Network**_, and is the container of _**Layers**_. Networks can contain multiple Regions which in turn (as stated above), can contain multiple Layers.
