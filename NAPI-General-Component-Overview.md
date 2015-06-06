@@ -4,7 +4,7 @@ This is a brief summary of components within a network together with a brief dis
 
 * [**Parameters**](https://github.com/numenta/htm.java/wiki/Parameters) - Settings containers used as arguments to the _**Network.create()**_ methods. The "harness" classes help to keep the code concise by offloading parameter configuration to another general class. These may or may not be configured to your liking, and are used for demonstration purposes here.
 
-Example used in the [Quick Start Guide]() 
+Example used in the [Quick Start Guide](https://github.com/numenta/htm.java/wiki/NAPI-Quick-Start-Guide) 
 ``` Java
 Parameters p = NetworkDemoHarness.getParameters();
 p = p.union(NetworkDemoHarness.getNetworkDemoTestEncoderParams());
