@@ -33,6 +33,14 @@ For less "ear-chattering" and more "quick-starting", see the [Quick Start Guide 
 
 Well, since you're here, let's talk more about how the NAPI is designed and a bit more about its features.
 
+In **HTM.java**, the hierarchical entities seek to provide corollaries to actual biological structures. A Network can be thought of like a single neocortex, while a Region can be thought of as a location in the neocortex that is sensitized to a particular function, behavior or memory. Lastly, Layers are metaphors for actual layers in the neocortex such as the 6 layers identified by neurological researchers and scientists. Thus, in HTM.java, the Layer is the container for the _**Connections**_ object and eventually will hold the column/cell matrix that the Connections object now holds. (**Hint** Work to be done here). The SpatialPooler and TemporalMemory describe how connections are formed and their associations, and algorithmic data flow - but are not physical members of a hierarchy - they describe **how** data **flows**.
+
+At the top level there is the Network. A Network is a container of Regions, which in turn contains Layers, which in turn contain algorithmic constructs. A Network can be both listened to and it can have data submitted to it. In fact, this is its normal usage pattern. Networks contain Regions.
+
+Regions are collections of Layers. While they are not an optional construct within a Network, they also don't do all that much. Regions are best thought of as "groups" of algorithmic hierarchies that may in the future, specialize on types of knowledge or types of behavior or other functionality. They are here mostly to provide a corollary to Regions in the neocortex - but mostly they are meant to identify and distinguish layers of functionality specialized for a particular purpose.
+
+***
+#### Usage
 First, as you can see above, entire networks can be constructed using the "fluent" style of declaration (all one method call chain). This reduces boilerplate typing and clarifies the hierarchical structure of the api's constructs.
 
 Secondly, the whole framework is designed with Streaming data and Asynchronous usage in mind. The network's _**Sensors**_ were implemented using the Java 8 Streams API and will be totally asynchronous ready when work on the various _**Encoders**_ is completed to make them thread safe.
