@@ -66,7 +66,7 @@ Networks can be fed either by connecting them to receive streaming data "automat
 
 > ManualInput objects inherit from Inference (the interface received on output and passed between layers, regions, and other components)
 
-At the other end, _**Networks**_ can be subscribed to (And so can Regions, and Layers - see Region.observe() and Layer.observe()) in order to receive data "out of the top":
+At the other end, _**Networks**_ can be subscribed to in order to receive data "out of the top" (And so can Regions, and Layers - see Region.observe() and Layer.observe() ):
 
 ``` Java
 Observable<Inference> o = network.observe(); // This Observable can be used a million different ways!
