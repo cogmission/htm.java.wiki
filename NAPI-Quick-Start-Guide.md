@@ -38,5 +38,4 @@ network.start();
 alterParameter(KEY.AUTO_CLASSIFY, Boolean.TRUE) 
 ``` 
 method statement which is injected here. This tells the framework to use a _**copy**_ of the _**Parameters**_ object within this _**Layer**_. Normally, _**Parameters**_ are inherited from the parent container (i.e. _**Region**_ or _**Network**_), but when used, this method allows local altering of a given parameter without affecting the _**Parameters**_ object used throughout the network.
-
-7. [7] **Anomaly** - The anomaly computer. Can be used as shown above or can be further customized by creation outside of the fluent network declaration.
+7. [7.] **Anomaly** - The anomaly computer. Can be used as shown above or can be further customized by creation outside of the fluent network declaration.
