@@ -52,6 +52,6 @@ inner.put("periodic", false);
 inner.put("clipInput", false);
 inner.put("forced", false); // Used to force a non-standard ratio of "n" and "w" values.
 inner.put("fieldName", "consumption"); // We'll use "consumption" here
-inner.put("fieldType", "float"); // See [FieldMetaTypes](
+inner.put("fieldType", "float"); // See [FieldMetaTypes](https://github.com/numenta/htm.java/blob/master/src/main/java/org/numenta/nupic/FieldMetaType.java) for an example of valid type strings
 inner.put("encoderType", "RandomDistributedScalarEncoder"); // Use the class name of the encoder.
 ```
