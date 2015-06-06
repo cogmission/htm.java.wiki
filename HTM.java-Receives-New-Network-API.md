@@ -27,3 +27,13 @@ network.start();
 For less "ear-chattering" and more "quick-starting", see the [Quick Start Guide & Docs](https://github.com/numenta/htm.java/wiki/NAPI-Quick-Start-Guide)
 
 Decided to stick around eh? 
+
+Well, since you're here, let's talk more about how the NAPI is designed and a bit more about its features.
+
+First, as you can see above, entire networks can be constructed using the "fluent" style of declaration (all one method call chain). This reduces boilerplate typing and clarifies the hierarchical structure of the api's constructs.
+
+Secondly, the whole framework is designed with Streaming data and Asynchronous usage in mind. The network's _**Sensors**_ were implemented using the Java 8 Streams API and will be totally asynchronous ready when work on the various _**Encoders**_ is completed to make them thread safe.
+
+HTM.java's Stream usage has been customized to include "batching" of input - speeding up parallel processing by up to 30 or 40%. The [BatchedCsvStreamBenchmark](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/BatchedCsvStreamBenchmark.java) test class can be run to see your mileage. 
+
+Additionally the [RxJava reactive extensions library](http://reactivex.io/documentation/observable.html)
