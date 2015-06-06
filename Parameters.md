@@ -39,9 +39,11 @@ spatial.union(temporal); // Now contains only those params specific to the SP an
 
 ``` Java
 // This map contains keys which are field names or column names from csv files.
-Map<String, Map<String, Object>> encoderMap = new HashMap<>();
+Map<String, Map<String, Object>> fieldEncodings = new HashMap<>();
 
 Map<String, Object> inner = new HashMap<>();
+
+// consumption
 inner.put("n", 500);
 inner.put("w", 21);
 inner.put("minVal", 0.0); // Only needed for ScalarEncoder - otherwise can be left empty
@@ -52,6 +54,30 @@ inner.put("periodic", false);
 inner.put("clipInput", false);
 inner.put("forced", false); // Used to force a non-standard ratio of "n" and "w" values.
 inner.put("fieldName", "consumption"); // We'll use "consumption" here
-inner.put("fieldType", "float"); // See [FieldMetaTypes](https://github.com/numenta/htm.java/blob/master/src/main/java/org/numenta/nupic/FieldMetaType.java) for an example of valid type strings
+inner.put("fieldType", "float"); // others are "string","datetime","int","float","bool","list"
 inner.put("encoderType", "RandomDistributedScalarEncoder"); // Use the class name of the encoder.
+
+fieldEncodings.put("consumption", inner);
+
+// Timestamp
+inner = new HashMap<>();
+inner.put("n", 0);
+inner.put("w", 0);
+inner.put("minVal", 0.0);
+inner.put("maxVal", 0.0);
+inner.put("radius", 0.0);
+inner.put("resolution", 0.0);
+inner.put("periodic", false);
+inner.put("clipInput", false);
+inner.put("forced", false); 
+inner.put("fieldName", "timestamp");
+inner.put("fieldType", "datetime");
+inner.put("encoderType", "DateEncoder");
+inner.put(KEY.DATEFIELD_TOFD.getFieldName(), new Tuple(21,9.5)); // Time of day
+inner.put(KEY.DATEFIELD_PATTERN.getFieldName(), "MM/dd/YY HH:mm"); // Date Pattern to be expected
+
+fieldEncodings.put("timestamp", inner);
+
+// Finally add the encoding map to the Parameters
+p.setParameterByKey(KEY.FIELD_ENCODING_MAP, fieldEncodings);
 ```
