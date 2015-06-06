@@ -92,7 +92,7 @@ o.subscribe(new Subscriber<Inference>() {
 
 Now that the ground work has been laid, there is a **TON** of things to do! If you would like to get your name in bright lights, or simply help out with HTM.java drop a line to the **hackers** mailing list and offer to help - all are welcome (at any level!).
 
-For more in depth information (Still being developed), start here with the [NAPI - General Component Overview](https://github.com/numenta/htm.java/wiki/NAPI-General-Component-Overview).
+For more in depth information (Still being developed), start here with the [NAPI - General Component Overview](https://github.com/numenta/htm.java/wiki/NAPI-General-Component-Overview); which leads into a tutorial series of wiki pages and docs.
 
 To dig right in, look at the [Quick Start Guide](https://github.com/numenta/htm.java/wiki/NAPI-Quick-Start-Guide)
 
