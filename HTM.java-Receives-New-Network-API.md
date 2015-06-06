@@ -53,6 +53,26 @@ Additionally, because at all levels (except the bottom input level), _**Inferenc
 
 This is discussed in more detail in the wiki linked below, but we just wanted to touch on this briefly.
 
-Networks can be fed either by connecting them to receive streaming data "automatically" by declaring a _**FileSensor**_ or _**URLSensor**_. Additionally you can call _**Layer.compute()**_ directly with either an int[], String[] (not fully implemented), Map (like an encoder mapping), or _**ManualInput**_ object. 
+Networks can be fed either by connecting them to receive streaming data "automatically" by declaring a _**FileSensor**_ or _**URLSensor**_. Additionally you can call _**Layer.compute()**_ directly with either an **int[]**, **String[]** (not fully implemented), **Map** (like an encoder mapping), or **ManualInput** object. 
 
 > ManualInput objects inherit from Inference (the interface received on output and passed between layers, regions, and other components)
+
+At the other end, Networks can be subscribed to in order to receive data "out of the top":
+``` Java
+Observable<Inference> o = network.observe(); // This Observable can be used a million different ways!
+o.subscribe(new Subscriber<Inference>() {
+    @Override 
+    public void onCompleted() {
+        // Do finalization work here if desired
+    }
+
+    @Override 
+    public void onError(Throwable e) {
+        // Error handling here
+    }
+
+    @Override public void onNext(Inference i) {
+        // Called on every cycle of the Network - work is done here
+    }
+});
+```
