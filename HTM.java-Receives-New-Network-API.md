@@ -92,6 +92,5 @@ Happy Hacking!
 
 
 **David Ray**  
-Java Solutions Architect  
-#### [Cortical.io](http://cortical.io)
+Java Solutions Architect, [Cortical.io](http://cortical.io)
 
