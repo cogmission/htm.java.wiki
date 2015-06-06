@@ -86,5 +86,11 @@ Now that the ground work has been laid, there is a **TON** of things to do! If y
 
 For more in depth information (Still being developed), start [here](https://github.com/numenta/htm.java/wiki/NAPI-General-Component-Overview) with the component overview.
 
-To dig right in, look [here]()
+To dig right in, look at the [Quick Start Guide](https://github.com/numenta/htm.java/wiki/NAPI-Quick-Start-Guide)
+
 Happy Hacking!
+
+#### David Ray
+Java Solutions Architect
+[Cortical.io](http://cortical.io)
+
