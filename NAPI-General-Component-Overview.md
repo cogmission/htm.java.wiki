@@ -2,26 +2,12 @@
 
 This is a brief summary of components within a network together with a brief discussion of their usage. Let's list them to get an understanding of what the api is doing underneath - (from bottom to top):  
 
-* **Parameters** - Settings containers used as arguments to the _**Network.create()**_ methods. The "harness" classes help to keep the code concise by offloading parameter configuration to another general class. These may or may not be configured to your liking, and are used for demonstration purposes here.
+* [**Parameters**](https://github.com/numenta/htm.java/wiki/Parameters) - Settings containers used as arguments to the _**Network.create()**_ methods. The "harness" classes help to keep the code concise by offloading parameter configuration to another general class. These may or may not be configured to your liking, and are used for demonstration purposes here.
 
 Example used in the [Quick Start Guide]() 
 ``` Java
 Parameters p = NetworkDemoHarness.getParameters();
 p = p.union(NetworkDemoHarness.getNetworkDemoTestEncoderParams());
-```
-
-Example of general usage:
-``` Java
-Parameters p = Parameters.getAllDefaultParameters();
-// Set a few of your desired parameters...
-p.setParameterByKey(KEY.INPUT_DIMENSIONS, new int[] { 128, 128 });
-p.setParameterByKey(KEY.COLUMN_DIMENSIONS, new int[] { 200 });
-p.setParameterByKey(KEY.POTENTIAL_RADIUS, 3);
-p.setParameterByKey(KEY.POTENTIAL_PCT, 0.5);
-
-// And here Encoder parameter configuration is shown:
-// This map contains keys which are field names or column names from csv files.
-Map<String, Map<String, Object>> encoderMap = new HashMap<>();
 ```
 
 * **ResourceLocator** - Used to locate resources on the classpath such as files or even files in Jars! It provides a virtual resource link to the Sensor. This is very useful, but does have room for improvement/enhancement (**hint**) :-)
