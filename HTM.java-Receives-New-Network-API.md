@@ -54,7 +54,7 @@ Additionally, because at all levels (except the bottom input level), _**Inferenc
 
 This is discussed in more detail in the wiki linked below, but we just wanted to touch on this briefly.
 
-Networks can be fed either by connecting them to receive streaming data "automatically" by declaring a _**FileSensor**_ or _**URLSensor**_. Additionally you can call _**Layer.compute()**_ directly with either an **int[]**, **String[]** (not fully implemented), **Map** (like an encoder mapping), or **ManualInput** object. 
+Networks can be fed either by connecting them to receive streaming data "automatically" by declaring a _**FileSensor**_ or _**URLSensor**_. Additionally you can call _**Layer.compute()**_ directly with either an **int[]**, **String[]** (not fully implemented), **Map** (like an encoder mapping), or **ManualInput** object. Lastly, you can use an _**ObservableSensor**_ to either feed in data manually **--or--** connect to other Observable emitters within your applications!
 
 > ManualInput objects inherit from Inference (the interface received on output and passed between layers, regions, and other components)
 
@@ -93,4 +93,3 @@ Happy Hacking!
 
 **David Ray**  
 Java Solutions Architect, [Cortical.io](http://cortical.io)
-
