@@ -37,5 +37,9 @@ network.start();
 ``` Java 
 alterParameter(KEY.AUTO_CLASSIFY, Boolean.TRUE) 
 ``` 
-method statement which is injected here. This tells the framework to use a _**copy**_ of the _**Parameters**_ object within this _**Layer**_. Normally, _**Parameters**_ are inherited from the parent container (i.e. _**Region**_ or _**Network**_), but when used, this method allows local altering of a given parameter without affecting the _**Parameters**_ object used throughout the network.
+method statement which is injected here. This tells the framework to use a _**copy**_ of the _**Parameters**_ object within this _**Layer**_. Normally, _**Parameters**_ are inherited from the parent container (i.e. _**Region**_ or _**Network**_), but when used, this method allows local altering of a given parameter without affecting the _**Parameters**_ object used throughout the network.  
 7. **Anomaly** - The anomaly computer. Can be used as shown above or can be further customized by creation outside of the fluent network declaration.
+
+8. **Layer** - Created by a factory method of _**Network**_, this is a network specific construct which is the container for all algorithms. Layers **are** the structure or allegory for the physical layers found in the neocortex. Layers contain the columns and cells discretely used by its configured algorithms (meaning two layers must be specifically configured to share columns, cells or _**Connections**_ objects - which is possible). 
+
+9. **Regions** - Also created by a factory method of _**Network**_, and is the container of _**Layer**_s.
