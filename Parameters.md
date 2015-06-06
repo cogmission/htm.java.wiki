@@ -33,7 +33,7 @@ spatial.union(temporal); // Now contains only those params specific to the SP an
 
 ```
 
-### Configuring Encoder Parameters
+#### Configuring Encoder Parameters
 
 **Let's use the HotGym fields, "consumption" and "timestamp" as an example:**
 
@@ -80,4 +80,22 @@ fieldEncodings.put("timestamp", inner);
 
 // Finally add the encoding map to the Parameters
 p.setParameterByKey(KEY.FIELD_ENCODING_MAP, fieldEncodings);
+```
+
+#### Anomaly Parameters
+
+If you should need to customize an _**Anomaly**_ computer's settings, it can be done like this:
+
+``` Java
+Map<String, Object> params = new HashMap<>();
+params.put(KEY_MODE, Mode.PURE);
+params.put(KEY_WINDOW_SIZE, 3);
+params.put(KEY_USE_MOVING_AVG, true);
+Anomaly customAnomaly = Anomaly.create(params);
+
+// Then insert into network:
+Network.create("Network API Demo", p)
+    .add(Network.createRegion("Region 1")
+        .add(Network.createLayer("Layer 2/3", p)
+            .add(customAnomaly)));
 ```
