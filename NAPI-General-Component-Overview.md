@@ -2,6 +2,10 @@ This is a brief summary of components within a network together with a brief dis
 
 * **Parameters** - Settings containers used as arguments to the _**Network.create()**_ methods. The "harness" classes help to keep the code concise by offloading parameter configuration to another general class. These may or may not be configured to your liking, and are used for demonstration purposes here.
 
+``` Java
+Parameters p = NetworkDemoHarness.getParameters();
+p = p.union(NetworkDemoHarness.getNetworkDemoTestEncoderParams());
+```
 * **ResourceLocator** - Used to locate resources on the classpath such as files or even files in Jars! It provides a virtual resource link to the Sensor. This is very useful, but does have room for improvement/enhancement (**hint**) :-)
 
 * **Sensor** - Contains 3 flavors: _**FileSensor**_, _**URLSensor**_, _**ObservableSensor**_. These specify different ways to connect to data and submit input into a network.
