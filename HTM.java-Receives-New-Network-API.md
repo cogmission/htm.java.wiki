@@ -90,7 +90,8 @@ To dig right in, look at the [Quick Start Guide](https://github.com/numenta/htm.
 
 Happy Hacking!
 
-#### David Ray
+
+**David Ray**
 Java Solutions Architect  
 [Cortical.io](http://cortical.io)
 
