@@ -78,3 +78,11 @@ o.subscribe(new Subscriber<Inference>() {
     }
 });
 ```
+
+***
+#### Where do I fit in?
+
+Now that the ground work has been laid, there is a **TON** of things to do! If you would like to get your name in bright lights, or simply help out with HTM.java drop a line to the **hackers** mailing list and offer to help - all are welcome (at any level!).
+
+For more in depth information (Still being developed), start [here](
+Happy Hacking!
