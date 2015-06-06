@@ -25,6 +25,8 @@ network.start();
 
 **...and that's it!**  The above network (while simple), contains a full complement of all NuPIC algorithms and computational devices. Let's list them to be clear (from bottom to top):  
 
+1. ResourceLocator - Used to locate resources on the classpath such as files or even files in Jars! It provides a virtual resource link to the Sensor.
+
 1. Sensor - Contains 3 flavors: FileSensor, URLSensor, ObservableSensor. These specify different ways to connect to data and submit input into a network.
 
 2. MultiEncoder - Created automatically by all _Sensors_ using the encoder parameters inserted into the _Parameters_ object and header lines found in the given file (or in the case of ObservableSensor which is used for manual/programmatic data submission, headers can be inserted by hand).
