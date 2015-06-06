@@ -1,8 +1,6 @@
 This page contains an in-depth discussion of Parameters.
 
 
-#### Encoder Parameters
-
 Example of general usage:
 ``` Java
 Parameters p = Parameters.getAllDefaultParameters();
