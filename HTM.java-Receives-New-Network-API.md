@@ -49,6 +49,7 @@ Additionally, because at all levels (except the bottom input level), _**Inferenc
 
 > _**This means that you can take output from any point and operate on it (combine, zip, merge, delay etc.) in your own applications using RxJava idioms!**_
 
+***
 #### A bit about input / output (FEED ME!)
 
 This is discussed in more detail in the wiki linked below, but we just wanted to touch on this briefly.
