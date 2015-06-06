@@ -1,6 +1,6 @@
-We're [ insert understatement here ] "_**excited**_?" to announce the completion of the Network API **(NAPI)** for the [Java™](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html) port of NuPIC. This addition to HTM.java will usher in a whole new realm of possibilities for application integration and for streaming data applications.
+We're _[ insert understatement here ]_ "_**excited**_?" to announce the completion of the Network API **(NAPI)** for the [Java™](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html) port of NuPIC. This addition to HTM.java will usher in a whole new realm of possibilities for application integration and for streaming data applications.
 
-Stream of consciousness you say? Maybe someday... :-) For now let us be content with easy integration of Numenta's learning, prediction, and anomaly detection algorithms into new forward-thinking Java applications; distributed data applications; and enterprise ecosystems.
+**Stream of consciousness you say? Maybe someday... :-)** For now let us be content with easy integration of Numenta's learning, prediction, and anomaly detection algorithms into new forward-thinking Java applications; distributed data applications; and enterprise ecosystems.
 
 Until now, Java users of NuPIC had to be content with piecing together individual algorithmic components by supplying their own duct-tape, stitching and glue. This is no longer necessary, as the NAPI is very robust; has lots of features, and most importantly - is **hypnotizing-ly easy to work with!**
 
@@ -26,7 +26,8 @@ network.start();
 
 For less "ear-chattering" and more "quick-starting", see the [Quick Start Guide & Docs](https://github.com/numenta/htm.java/wiki/NAPI-Quick-Start-Guide)
 
-Decided to stick around eh? 
+***
+#### Decided to stick around eh? 
 
 Well, since you're here, let's talk more about how the NAPI is designed and a bit more about its features.
 
@@ -34,8 +35,12 @@ First, as you can see above, entire networks can be constructed using the "fluen
 
 Secondly, the whole framework is designed with Streaming data and Asynchronous usage in mind. The network's _**Sensors**_ were implemented using the Java 8 Streams API and will be totally asynchronous ready when work on the various _**Encoders**_ is completed to make them thread safe.
 
-HTM.java's Stream usage has been customized to include "batching" of input - speeding up parallel processing by up to 30 or 40%. The [BatchedCsvStreamBenchmark](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/BatchedCsvStreamBenchmark.java) test class can be run to see your mileage. 
+> HTM.java's Stream usage has been customized to include "batching" of input - speeding up parallel processing by up to 30 or 40%. The [BatchedCsvStreamBenchmark](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/BatchedCsvStreamBenchmark.java) test class can be run to see your mileage. 
 
-Finally, the [RxJava reactive extensions library](http://reactivex.io/documentation/observable.html) was used throughout to simplify the connection of algorithms within a _**Layer**_. Think about it...
+Finally, the [RxJava reactive extensions library](http://reactivex.io/documentation/observable.html) was used throughout to simplify the connection of algorithms within a _**Layer**_. 
 
-Each Layer can contain one or more components, and it is unknown which ones will exist in any given Layer. Next, these components all output different data and take in different data in different combinations. So a framework that allows for all of this must be adaptable and able to transform data based on the dynamic existence or non-existence of any particular algorithm or component!
+Think about it...
+
+> _Each Layer can contain one or more components, and it is unknown which ones will exist in any given Layer. Next, these components all output different data and take in different data in different combinations. So a framework that allows for all of this must be adaptable and able to transform data based on the dynamic existence or non-existence of any particular algorithm or component!_
+
+Additionally, because at all levels (except the bottom input level), _**Inference**_ objects are passed between components, layers and regions; RxJava Observables can be obtained at any point in the hierarchy, and subscribed to to receive output data --or-- they can be combined, operated upon and manipulated in Map-Reduce form! **How exciting is that? _This means that you can take output from any point and operate on it (combine, zip, merge, delay etc.) in your own applications using RxJava idioms!_**
