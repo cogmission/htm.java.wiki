@@ -1,7 +1,7 @@
 This page contains an in-depth discussion of Parameters.
 
 
-Example of general usage:
+#### Example of general usage:
 ``` Java
 Parameters p = Parameters.getAllDefaultParameters();
 // Set a few of your desired parameters...
