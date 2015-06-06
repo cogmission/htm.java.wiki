@@ -36,4 +36,6 @@ Secondly, the whole framework is designed with Streaming data and Asynchronous u
 
 HTM.java's Stream usage has been customized to include "batching" of input - speeding up parallel processing by up to 30 or 40%. The [BatchedCsvStreamBenchmark](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/BatchedCsvStreamBenchmark.java) test class can be run to see your mileage. 
 
-Additionally the [RxJava reactive extensions library](http://reactivex.io/documentation/observable.html)
+Finally, the [RxJava reactive extensions library](http://reactivex.io/documentation/observable.html) was used throughout to simplify the connection of algorithms within a _**Layer**_. Think about it...
+
+Each Layer can contain one or more components, and it is unknown which ones will exist in any given Layer. Next, these components all output different data and take in different data in different combinations. So a framework that allows for all of this must be adaptable and able to transform data based on the dynamic existence or non-existence of any particular algorithm or component!
