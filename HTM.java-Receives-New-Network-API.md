@@ -53,4 +53,6 @@ Additionally, because at all levels (except the bottom input level), _**Inferenc
 
 This is discussed in more detail in the wiki linked below, but we just wanted to touch on this briefly.
 
-Networks can be fed 
+Networks can be fed either by connecting them to receive streaming data "automatically" by declaring a _**FileSensor**_ or _**URLSensor**_. Additionally you can call _**Layer.compute()**_ directly with either an int[], String[] (not fully implemented), Map (like an encoder mapping), or _**ManualInput**_ object. 
+
+> ManualInput objects inherit from Inference (the interface received on output and passed between layers, regions, and other components)
