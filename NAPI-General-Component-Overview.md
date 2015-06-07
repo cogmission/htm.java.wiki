@@ -3,12 +3,13 @@
 #### This is a brief summary of components within a network together with a brief discussion of their usage. Let's list them to get an understanding of what the api is doing underneath - (from bottom to top): 
 
 *** 
-* [**Input File Format**](https://github.com/numenta/nupic/wiki/NuPIC-Input-Data-File-Format) 
-Here is an example input file header: (All headers must have 3 lines)
-> timestamp,consumption,type
-datetime,float,list
-T,,C
-HTM.java follows the NuPIC Input File Format seen at the link to the left - _**except**_ - for a couple of flags (see [HTM.java SensorFlags](http://www.metaware.us/nupic/java/doc/org/numenta/nupic/network/sensor/SensorFlags.html)). These are the "L" flag which specifies a "learning" column, and the "B" flag which is automatically inserted into the file when no flag is specified for a column (which you don't have to be concerned with really). The "T" flag while encouraged, does not mean that the encoders cycle through known datetime formats.  
+* [**Input File Format**](https://github.com/numenta/nupic/wiki/NuPIC-Input-Data-File-Format) - Here is an example input file header: (All headers must have 3 lines)  
+
+> timestamp,consumption,type  
+datetime,float,list  
+T,,C   
+
+HTM.java follows the NuPIC Input File Format seen at the link above - _**except**_ - for a couple of flags (see [HTM.java SensorFlags](http://www.metaware.us/nupic/java/doc/org/numenta/nupic/network/sensor/SensorFlags.html)). These are the "L" flag which specifies a "learning" column, and the "B" flag which is automatically inserted into the file when no flag is specified for a column (which you don't have to be concerned with really). The "T" flag while encouraged, does not mean that the encoders cycle through known datetime formats.  
 
 For the time being, date formats are specified in the _**Parameters**_ object like this:
 ``` Java
