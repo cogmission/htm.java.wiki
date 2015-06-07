@@ -17,4 +17,4 @@ Additionally, the [Connections](http://www.cognitionmission.com/nupic/java/doc/o
 
 The above separation will allow total freedom of reuse, elimination of redundancy with multiple hierarchies, memory conservation, serialization/persistence, and isolation for the purposes of adding concurrency or parallelism later.
 
-**Next:** [Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
+**Next:** [Network Intro](https://github.com/numenta/htm.java/wiki/HTM.java-Receives-New-Network-API-(NAPI))
