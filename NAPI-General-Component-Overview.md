@@ -51,4 +51,8 @@ alterParameter(KEY.AUTO_CLASSIFY, Boolean.TRUE)
 * **Layer** - Created by a factory method of _**Network**_, this is a network specific construct which is the container for all algorithms. Layers **are** the structure or allegory for the physical layers found in the neocortex. Layers contain the columns and cells discretely used by its configured algorithms (meaning two layers must be specifically configured to share columns, cells or _**Connections**_ objects - which is possible). Multiple _**Layers**_ may be connected together within a given _**Region**_.
 
 *** 
-* **Region** - Also created by a factory method of _**Network**_, and is the container of _**Layers**_. Networks can contain multiple Regions which in turn (as stated above), can contain multiple Layers.
+* **Region** - Also created by a factory method of _**Network**_, and is the container of _**Layers**_. 
+
+*** 
+* **Network** - Contains all constructs and is the "typical" interface through which a network is used. 
+Networks can contain multiple Regions which in turn (as stated above), can contain multiple Layers.
