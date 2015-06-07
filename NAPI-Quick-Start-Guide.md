@@ -93,3 +93,5 @@ Network network = Network.create("Network API Demo", p)
 (see Layer.testBasicSetup_SpatialPooler_MANUAL_MODE() as an example of direct Layer input)
 
 6. When using an ObservableSensor, a Publisher should be used to programmatically enter the header and to setup the sensor. See LayerTest.testLayerWithObservableInput() for an example of how this is accomplished.
+
+7. The LayerTest class also shows how to "warm up" the SpatialPooler before forwarding data to a TemporalMemory within a given Layer. This simply means that you can specify the number of cycles to send the data through the SpatialPooler (skipping the rest of the Layer input chain), before allowing the data to be forwarded through to the rest of the Layer. This is a cool feature that optimizes initialization and learning of a Layer such that the TemporalMemory and SpatialPooler aren't learning at the same time (which can lead to sub-optimal performance).
