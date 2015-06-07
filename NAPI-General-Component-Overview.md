@@ -36,7 +36,7 @@ p = p.union(NetworkDemoHarness.getNetworkDemoTestEncoderParams());
 * **Sensor** - Contains 3 flavors: _**FileSensor**_, _**URLSensor**_, _**ObservableSensor**_. These specify different ways to connect to data and submit input into a network.
 
 *** 
-* **[MultiEncoder]()** - Is created _automagically_ by all _**Sensors**_ using the encoder parameters inserted into the _**Parameters**_ object and header lines found in the given file (or in the case of _**ObservableSensor**_ which is used for manual/programmatic data submission, headers can be inserted by hand). A _**MultiEncoder**_ is a specialized encoder which is a container for other encoders. In this case, there are two child encoders created; a _**Scalar**_ encoder for the "consumption" field (double); and a _**DateEncoder**_ to parse and encode the date column of the CSV input file.
+* **[MultiEncoder](https://github.com/numenta/htm.java/wiki/MultiEncoders)** - Is created _automagically_ by all _**Sensors**_ using the encoder parameters inserted into the _**Parameters**_ object and header lines found in the given file (or in the case of _**ObservableSensor**_ which is used for manual/programmatic data submission, headers can be inserted by hand). A _**MultiEncoder**_ is a specialized encoder which is a container for other encoders. In this case, there are two child encoders created; a _**Scalar**_ encoder for the "consumption" field (double); and a _**DateEncoder**_ to parse and encode the date column of the CSV input file.
 
 ***  
 * **SpatialPooler** - Optionally added to a given network's _**Layer**_ to provide spatial learning. The SpatialPooler is automatically configured during Layer initialization using the specified _**Parameters**_ object.
