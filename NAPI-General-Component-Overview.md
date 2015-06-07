@@ -45,12 +45,21 @@ p = p.union(NetworkDemoHarness.getNetworkDemoTestEncoderParams());
 * **TemporalMemory** - Optionally added to a given network to provide temporal/sequence learning.
 
 *** 
-* **CLAClassifier** - (Not seen above) ...at least not explicitly. There are two things of note here. The first is that only a Boolean is declared here to indicate that a classifier is desired at this location; and secondly there is this method:  
+* **CLAClassifier** - (Not seen below) ...at least not explicitly. 
+``` Java
+Network network = Network.create("Network API Demo", p)
+    .add(Network.createRegion("Region 1")
+        .add(Network.createLayer("Layer 2/3", p)
+          **.alterParameter(KEY.AUTO_CLASSIFY, Boolean.TRUE)**
+            .add(new SpatialPooler())
+```
+
+There are two things of note here. The first is that only a Boolean is declared here to indicate that a classifier is desired at this location; and secondly there is this method:  
  
 ``` Java 
 alterParameter(KEY.AUTO_CLASSIFY, Boolean.TRUE) 
 ``` 
-> This method statement which is specifically injected here, tells the framework to use a _**copy**_ of the _**Parameters**_ object within this _**Layer**_. Normally, _**Parameters**_ are inherited from the parent container (i.e. _**Region**_ or _**Network**_), but when used, this method allows local altering of a given parameter without affecting the _**Parameters**_ object used throughout the network. 
+_This method statement which is specifically injected here, tells the framework to use a **copy** of the **Parameters** object within this **Layer**. Normally, **Parameters** are inherited from the parent container (i.e. **Region** or **Network**), but when used, this method allows local altering of a given parameter without affecting the **Parameters** object used throughout the network. _
 
 ***  
 * **Anomaly** - The anomaly computer. Can be used as shown above or can be further customized by creation outside of the fluent network declaration.
