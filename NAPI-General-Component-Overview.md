@@ -59,7 +59,7 @@ There are two things of note here. The first is that only a Boolean is declared 
 ``` Java 
 alterParameter(KEY.AUTO_CLASSIFY, Boolean.TRUE) 
 ``` 
-_This method statement which is specifically injected here, tells the framework to use a **copy** of the **Parameters** object within this **Layer**. Normally, **Parameters** are inherited from the parent container (i.e. **Region** or **Network**), but when used, this method allows local altering of a given parameter without affecting the **Parameters** object used throughout the network. _
+_This method statement which is specifically injected here, tells the framework to use a **copy** of the **Parameters** object within this **Layer**. Normally, **Parameters** are inherited from the parent container (i.e. **Region** or **Network**), but when used, this method allows local altering of a given parameter without affecting the **Parameters** object used throughout the network._
 
 ***  
 * **Anomaly** - The anomaly computer. Can be used as shown above or can be further customized by creation outside of the fluent network declaration.
