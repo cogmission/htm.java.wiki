@@ -12,6 +12,10 @@
 
 * **SpatialPooler inhibition phase parallelization** - This will speed up the local inhibition phase of the SpatialPooler; this should be looked into because discussions with @Subutai, @Fergal Byrne, @Felix Andrews, @cogmission have revealed this as being possible! :+1: 
 
+* **Prediction Assisted Spatial Pooling (PAsp) - Fergal Byrnes idea of a Hybrid SpatialPooler TemporalMemory algorithm that executes a prediction phase which contributes to column activation in the SpatialPooler. We need to experiment with this, and since the NAPI is fully pluggable, we should simply have an experimental algorithm class to research this idea.
+
+* **Research Package Re-purposing** - Move the essential algorithms out of the "Research" package so that we can then populate it with some of the longer-lasting algorithms from [nupic.research](https://github.com/numenta/nupic.research).
+
 * **SDR** - We need to take a final look at SDRs and determine whether we should abstract the int[] format of an SDR to a discrete class which can hold other information about the int[] and perform transformations and operations on an SDR such as sparse-to-dense-and-back-to-sparse operations (as one example of operations performed constantly on int[] SDRs).
 
 * **Design Review** - We need to look at areas to enhance and design objectives to complete now that the Network API has been completed.
