@@ -44,7 +44,7 @@ The last level in the hierarchy is the _**Layer**_. Layers contain the column/ce
 The _**Inference**_ object emitted contains a vast amount of information such as the predicted columns, the previously predicted columns, the activated columns etc. In addition data may be retrieved from a given Layer following each cycle also. 
 
 ***
-#### Usage
+#### Usage (A bit of FRP)
 First, as you can see above, entire networks can be constructed using the "fluent" style of declaration (all one method call chain). This reduces boilerplate typing and clarifies the hierarchical structure of the api's constructs.
 
 Secondly, the whole framework is designed with Streaming data and Asynchronous usage in mind. The network's _**Sensors**_ were implemented using the Java 8 Streams API and will be totally asynchronous ready when work on the various _**Encoders**_ is completed to make them thread safe.
@@ -70,7 +70,9 @@ Networks can be fed either by connecting them to receive streaming data "automat
 
 > ManualInput objects inherit from Inference (the interface received on output and passed between layers, regions, and other components)
 
-At the other end, _**Networks**_ can be subscribed to in order to receive data "out of the top" (And so can Regions, and Layers - see _**Region.observe()**_ and _**Layer.observe()**_ ):
+At the other end, _**Networks**_ can be subscribed to in order to receive data "out of the top" (And so can Regions, and Layers - see _**Region.observe()**_ and _**Layer.observe()**_ ).
+
+Here's a brief look at the Observable interface's simplicity:
 
 ``` Java
 Observable<Inference> o = network.observe(); // This Observable can be used a million different ways!
