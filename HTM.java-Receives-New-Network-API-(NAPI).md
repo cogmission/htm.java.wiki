@@ -49,7 +49,7 @@ First, as you can see above, entire networks can be constructed using the "fluen
 
 Secondly, the whole framework is designed with Streaming data and Asynchronous usage in mind. The network's _**Sensors**_ were implemented using the Java 8 Streams API and will be totally asynchronous ready when work on the various _**Encoders**_ is completed to make them thread safe.
 
-> HTM.java's Stream usage has been customized to include "batching" of input - speeding up parallel processing by up to 30 or 40%. The [BatchedCsvStreamBenchmark](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/BatchedCsvStreamBenchmark.java) test class can be run to see your mileage. 
+> HTM.java's Stream usage has been customized to include "batching" of input - speeding up parallel processing by up to 30 or 40%. The [BatchedCsvStreamBenchmark](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/BatchedCsvStreamBenchmark.java) test class can be run as a demonstration. (Your mileage may vary) 
 
 Finally, the [RxJava Reactive Extensions library](http://reactivex.io/documentation/observable.html) was used throughout to simplify the connection of algorithms within a _**Layer**_. 
 
