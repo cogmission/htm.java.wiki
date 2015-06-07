@@ -1,4 +1,4 @@
-## On the road again...
+## On the road again... (Completion of the Network API means this roadmap will be heavily surveyed and modified in the near future!)
 
 **Newly updated now that the goal of a Network API has been reached!**
 
