@@ -107,3 +107,6 @@ Happy Hacking!
 
 **David Ray**  
 Java Solutions Architect, [Cortical.io](http://cortical.io)
+
+
+**Next:** [Quick Start Guide](https://github.com/numenta/htm.java/wiki/NAPI-Quick-Start-Guide)
