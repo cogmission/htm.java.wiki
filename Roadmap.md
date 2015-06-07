@@ -8,6 +8,10 @@
 
 * **Layer** - The physical column/cell matrix needs to be pulled out of the _**Connections**_ class and housed inside the _**Layer**_ class. It has a method (Layer.using()) which is used to share the Connections class across more than one Layer; but now it needs to have a "Matrix?" class which can be shared across multiple layers if necessary, but that lives essentially within a single Layer by default. Layers describe an atomic algorithmic process (there being 6 of them, each playing their own part) but they all impact a single group of columns and cells within those columns.
 
+* **Encoder Concurrency** - The _**Encoder**_ encodeIntoArray() methods (of all encoders) and its call hierarchy needs to be concurrent or thread safe. This is in preparation for using encoders in parallel to take advantage of HTM.java's Sensor batch parallel processing capability; and as a precursor to parallelizing the inhibition phase of the Spatial Pooler - which is next on the design hit list!
+
+* **SpatialPooler inhibition phase parallelization** - This will speed up the local inhibition phase of the SpatialPooler; this should be looked into because discussions with @Subutai, @Fergal Byrne, @Felix Andrews, @cogmission have revealed this as being possible! :+1: 
+
 * **SDR** - We need to take a final look at SDRs and determine whether we should abstract the int[] format of an SDR to a discrete class which can hold other information about the int[] and perform transformations and operations on an SDR such as sparse-to-dense-and-back-to-sparse operations (as one example of operations performed constantly on int[] SDRs).
 
 * **Design Review** - We need to look at areas to enhance and design objectives to complete now that the Network API has been completed.
