@@ -2,6 +2,8 @@
 
 ###Welcome to the htm.java wiki! 
 
+##### 06/06/2015 - (Newly update entire wiki for arrival of new Network API)
+
 The official wiki for the **Java&trade;** language port of the [_**Numenta Platform for Intelligent Computing**_ **(NuPIC)**](http://github.com/numenta/nupic)
 
 For general information about **NuPIC**, **Numenta**, and the **Cortical Learning Algorithm**, please go to <http://numenta.org>.
