@@ -97,3 +97,6 @@ Network network = Network.create("Network API Demo", p)
 7. The LayerTest class also shows how to "warm up" the SpatialPooler before forwarding data to a TemporalMemory within a given Layer. This simply means that you can specify the number of cycles to send the data through the SpatialPooler (skipping the rest of the Layer input chain), before allowing the data to be forwarded through to the rest of the Layer. This is a cool feature that optimizes initialization and learning of a Layer such that the TemporalMemory and SpatialPooler aren't learning at the same time (which can lead to sub-optimal performance).
 
 For more detailed information start with the [General Component Overview](https://github.com/numenta/htm.java/wiki/NAPI-General-Component-Overview)
+
+
+**Next:** [Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
