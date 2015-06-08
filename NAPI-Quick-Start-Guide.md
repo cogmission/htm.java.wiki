@@ -99,4 +99,4 @@ Network network = Network.create("Network API Demo", p)
 For more detailed information start with the [General Component Overview](https://github.com/numenta/htm.java/wiki/NAPI-General-Component-Overview)
 
 
-**Next:** [Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
+**Next:** [NAPI In Depth Component Overview](https://github.com/numenta/htm.java/wiki/NAPI-General-Component-Overview)
