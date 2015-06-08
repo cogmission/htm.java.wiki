@@ -1,4 +1,6 @@
-Here you can find a more in depth explanation of the NAPI details, together with examples, and links to example code.
+Next: [NAPI In Depth Overview](https://github.com/numenta/htm.java/wiki/NAPI-General-Component-Overview)
+
+#### Here you can find a more in depth explanation of the NAPI details, together with examples, and links to example code.
 
 **Let's get started!**
 
