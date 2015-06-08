@@ -74,3 +74,6 @@ _This method statement which is specifically injected here, tells the framework 
 *** 
 * **Network** - Contains all constructs and is the "typical" interface through which a network is used. 
 Networks can contain multiple Regions which in turn (as stated above), can contain multiple Layers.
+
+
+**Next:** [Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
