@@ -12,7 +12,7 @@
 
 * **SpatialPooler inhibition phase parallelization** - This will speed up the local inhibition phase of the SpatialPooler; this should be looked into because discussions with @Subutai, @Fergal Byrne, @Felix Andrews, @cogmission have revealed this as being possible! :+1: 
 
-* **Prediction Assisted Spatial Pooling (PAsp)** - @FergalByrne s idea of a Hybrid SpatialPooler TemporalMemory algorithm that executes a prediction phase which contributes to column activation in the SpatialPooler. We need to experiment with this, and since the NAPI is fully pluggable, we should simply have an experimental algorithm class to research this idea.
+* **Prediction Assisted Spatial Pooling (PAsp)** - @FergalByrne s idea of a Hybrid SpatialPooler TemporalMemory algorithm that executes a prediction phase which contributes to column activation in the SpatialPooler. We need to experiment with this, and since the NAPI is fully pluggable, we should simply have an experimental algorithm class to research this idea. (see Research Package Re-purposing) below.
 
 * **Research Package Re-purposing** - Move the essential algorithms out of the "Research" package so that we can then populate it with some of the longer-lasting algorithms from [nupic.research](https://github.com/numenta/nupic.research).
 
