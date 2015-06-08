@@ -102,6 +102,11 @@ For more in depth information (Work in progress), start here with the [NAPI - In
 
 To dig right in, look at the [Quick Start Guide](https://github.com/numenta/htm.java/wiki/NAPI-Quick-Start-Guide)
 
+***
+#### Lastly...
+
+I'd like to mention that I've had a lot of help from my team members and the leadership at Cortical.io with organizing my work, and also being generously granted the time to work on this project! (I have such a **great** job) - Thank you!
+
 Happy Hacking!
 
 
