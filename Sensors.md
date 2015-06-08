@@ -5,4 +5,4 @@ _**Sensors**_ in HTM.java are "Network reception or retrieval objects". They com
 * **[URISensor](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/URISensorTest.java)** - Connects to a URL, and reads in CSV data line by line.
 * **[ObservableSensor](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/ObservableSensorTest.java)** - Created by passing in a _**[Publisher](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/ObservableSensorTest.java#L102)**_ which can be programmatically fed CSV data, line by line.
 
-Sensors are general data retrieval mechanisms
+Sensors are general data retrieval mechanisms and could potentially be used outside of the NAPI framework. A Decorator-Pattern is used with them to wrap them in an _**HTMSensor**_ which grants it HTM Network awareness and transforms the Stream into an HTM specific source of data (i.e. The _**Header**_ retrievable from the HTMSensor must be 3 lines long to support HTM Network specific headers).
