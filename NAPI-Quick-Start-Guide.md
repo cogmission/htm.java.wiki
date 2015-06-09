@@ -93,7 +93,7 @@ Network network = Network.create("Network API Demo", p)
 
 5. Network._**lookup(String regionName)**_ - returns the Region Object or null if it is not found.
 
-6 [Sensors](https://github.com/numenta/htm.java/wiki/Sensors) - See below for use of the 3 flavors; or click link to the left to get detailed information.
+6. [Sensors](https://github.com/numenta/htm.java/wiki/Sensors) - See below for use of the 3 flavors; or click link to the left to get detailed information.
 
 ``` Java
 Sensor.create(FileSensor::create, SensorParams.create(
