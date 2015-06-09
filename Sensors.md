@@ -76,8 +76,8 @@ Of course, you don't have to know all of this to use the different Sensor creati
 ***
 #### Underlying Java 8 Streams
 
-All of the Sensors (_**FileSensor**_, _**URISensor**_, even _**ObservableSensor**_), create java.util.Stream(s) internally upon creation. The [Stream](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html) created is a very specialized type called a [BatchedCsvStream](https://github.com/numenta/htm.java/blob/master/src/main/java/org/numenta/nupic/network/sensor/BatchedCsvStream.java#L322) which has two extra beneficial properties:
+All of the Sensors (_**FileSensor**_, _**URISensor**_, even _**ObservableSensor**_), create java.util.Stream(s) internally upon creation. The [Stream](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html) created is a very specialized type called a [BatchedCsvStream](https://github.com/numenta/htm.java/blob/master/src/main/java/org/numenta/nupic/network/sensor/BatchedCsvStream.java#L322) which has a few extra beneficial properties:
 
 * It incorporates batching when in parallel mode which gives it up to 30% performance increase.
-* It inserts a sequence number as a header in each row so that the stream can be reassembled in order farther down the line as to make cost of reassembling worth the parallelization.
-
+* It inserts a sequence number as a header in each row so that the stream can be reassembled in order farther down the line. This allows the parallelization to extend into client (consumer) code much deeper without worrying about how to reassemble later - and thus avoids a performance penalty for reassembly or at least allows us to make the trade-off in our favor. (i.e. when we look at parallelization of the "inhibition phase" of the SpatialPooler later on).
+* It separates the header information so that we can optimally process and create a header for the consuming encoder creation code.
