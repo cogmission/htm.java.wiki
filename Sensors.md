@@ -6,3 +6,24 @@ _**Sensors**_ in HTM.java are "Network reception or retrieval objects". They com
 * **[ObservableSensor](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/ObservableSensorTest.java)** - Created by passing in a _**[Publisher](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/ObservableSensorTest.java#L102)**_ which can be programmatically fed CSV data, line by line.
 
 Sensors are general data retrieval mechanisms and could potentially be used outside of the NAPI framework. A Decorator-Pattern is used with them to wrap them in an _**HTMSensor**_ which grants it HTM Network awareness and transforms the Stream into an HTM specific source of data (i.e. The _**Header**_ retrievable from the HTMSensor must be 3 lines long to support HTM Network specific headers).
+
+***
+#### Sensor Creation
+Here is an example of _**Sensor**_ creation for all 3 types:
+``` Java
+Sensor.create(FileSensor::create, SensorParams.create(
+                Keys::path, "", ResourceLocator.path("rec-center-hourly.csv")))
+
+Sensor.create(URISensor::create, SensorParams.create(
+                Keys::uri, "", "http://www.metaware.us/nupic/rec-center-hourly.csv"))
+
+
+Publisher manual = Publisher.builder()
+    .addHeader("timestamp,consumption")
+    .addHeader("datetime,float")
+    .addHeader("T,B") //see SensorFlags.java for more info
+    .build();
+Sensor.create(ObservableSensor::create, SensorParams.create(
+                Keys::obs, "", manual))
+```
+ 
