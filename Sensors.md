@@ -23,7 +23,16 @@ Publisher manual = Publisher.builder()
     .addHeader("datetime,float")
     .addHeader("T,B") //see SensorFlags.java for more info
     .build();
+
 Sensor.create(ObservableSensor::create, SensorParams.create(
                 Keys::obs, "", manual))
+
+// From there, for "manual" input call something like: 
+// (When the Sensor has been added to a Network, of course)
+
+manual.onNext("7/2/10 0:00,21.2");
+manual.onNext("7/2/10 1:00,34.0");
+manual.onNext("7/2/10 2:00,40.4");
+manual.onNext("7/2/10 3:00,123.4");
+
 ```
- 
