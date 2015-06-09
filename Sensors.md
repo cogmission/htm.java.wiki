@@ -42,7 +42,7 @@ manual.onNext("7/2/10 3:00,123.4");
 **For more info on programmatic manual entry see** [ObservableTest](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/ObservableSensorTest.java#L101)
 
 ***
-#### The underlying JDK 8 Stream...
+#### Method References...
 Here we will go into more of the gritty details underlying the _**Sensor**_ architecture.
 
 Ok so what kind of magic incantation is this!?!?
@@ -62,3 +62,11 @@ The first parameter (SensorFactory) is a [Functional Interface](http://www.lambd
 
 This magical incantation allows us to keep the Sensor creation code very concise while still allowing minimal code to create and return specific types of Sensors!
 
+The other half of the Sensor.create() formal parameters is the _**SensorParams**_ parameter. This class has a static create method also:
+``` Java
+SensorParams.create(Supplier<Keys.Args> keySet, Object... values)
+```
+
+SensorParams inherit from _**NamedTuple**_ which takes an array of String keys and an array of Object values as its construction parameters. Here, we use the functional interface Supplier which contains one method (get()) that takes no arguments and returns an object (Keys.Args). 
+
+_**Keys.Args**_ is class which returns an array of keys for the type indicated. This means Keys.obs() (or Keys::obs) returns an array of String keys used for retrieving ObservableSensor params from a NamedTuple. Likewise, Keys.path() (or Keys::path) returns keys for a FileSensor, and Keys.uri() (or Keys::uri) returns keys used to retrieve URI information of a URISensor. see the [Args enum](https://github.com/numenta/htm.java/blob/master/src/main/java/org/numenta/nupic/network/sensor/SensorParams.java#L55) in the _**SensorParams**_ java file. 
