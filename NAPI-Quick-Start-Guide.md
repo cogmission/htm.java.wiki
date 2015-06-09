@@ -106,7 +106,7 @@ Sensor.create(URISensor::create, SensorParams.create(
 Publisher manual = Publisher.builder()
     .addHeader("timestamp,consumption")
     .addHeader("datetime,float")
-    .addHeader("T,B") //see [SensorFlags]()
+    .addHeader("T,B") //see SensorFlags.java for more info
     .build();
 Sensor.create(ObservableSensor::create, SensorParams.create(
                 Keys::obs, "", manual))
