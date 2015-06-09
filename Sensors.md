@@ -40,3 +40,34 @@ manual.onNext("7/2/10 3:00,123.4");
 
 ```
 **For more info on programmatic manual entry see** [ObservableTest](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/ObservableSensorTest.java#L101)
+
+***
+#### The underlying JDK 8 Stream...
+Here we will go into more of the gritty details underlying the _**Sensor**_ architecture.
+
+Ok so what kind of magic incantation is this!?!?
+``` Java
+Sensor.create(URISensor::create, SensorParams.create(
+                Keys::uri, "", "http://www.metaware.us/nupic/rec-center-hourly.csv"))
+```
+
+It's not so bad, trust me... :-)  
+
+The create() method of Sensor, has the following signature:
+``` Java
+Sensor<URI> sensor = Sensor.create(SensorFactory factory, SensorParams params);
+```
+
+The first parameter (SensorFactory) is a [Functional Interface](http://www.lambdafaq.org/what-is-a-functional-interface/) (Meaning that it is an interface with exactly one abstract method) Inside of which (inside Sensor.create()), factory.create(params); is called. This means we can "substitute" a specific type (URISensor) which has the create(params) method and returns a specific type. This results in the factory method of URISensor (URISensor.create()) being called which returns a Sensor of type Sensor<URI>.
+
+This magical incantation allows us to keep the Sensor creation code very concise while still allowing minimal code to create and return specific types of Sensors!
+
+``` Java
+Sensor.create( f, p -> { f.create(p); } );
+```
+
+
+
+
+By using a [Functional Interface](http://www.lambdafaq.org/what-is-a-functional-interface/)
+_**Sensor::create**_ is a [Method Reference](https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html) which points to the _**Sensor.create()**_ method which takes a _**SensorFactory**_ and a _**SensorParams**_ as parameter arguments.
