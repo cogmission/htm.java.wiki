@@ -11,13 +11,16 @@ Sensors are general data retrieval mechanisms and could potentially be used outs
 #### Sensor Creation
 Here is an example of _**Sensor**_ creation for all 3 types:
 ``` Java
+
+// ---  File
 Sensor.create(FileSensor::create, SensorParams.create(
                 Keys::path, "", ResourceLocator.path("rec-center-hourly.csv")))
 
+// --- URL
 Sensor.create(URISensor::create, SensorParams.create(
                 Keys::uri, "", "http://www.metaware.us/nupic/rec-center-hourly.csv"))
 
-
+// --- Manual / Programmatic
 Publisher manual = Publisher.builder()
     .addHeader("timestamp,consumption")
     .addHeader("datetime,float")
