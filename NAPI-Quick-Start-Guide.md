@@ -82,6 +82,18 @@ Network network = Network.create("Network API Demo", p)
 ```
 
 ***
+#### Special "Fluent" methods
+1. Layer.**using(Connections)** - Used to set or share a _**Connections**_ object between two Layers where one Layer has a SpatialPooler and the next Layer has a TemporalMemory - and for some reason you need to separate the two algorithms into different Layers.
+
+2. Layer.**alterParameter(KEY.<some key>, value) - Used to set a value on a Layer _**WITHOUT**_ affecting the Parameters object set in other locations - even though it may be the same Parameters object. This creates a copy locally and all subsequent changes to the original Parameters object will not affect the Layer in question from that time on.
+
+3. Region.connect(String sinkLayer, String sourceLayer) and Network.connect(String sinkRegion, String sourceRegion) - these are two connection methods which are used to establish the actual connection after adding them to their respective parent containers.
+
+4. Region.lookup(String layerName) - returns the Layer Object or null if it is not found.
+
+5. Network.lookup(String regionName) - returns the Region Object or null if it is not found.
+
+***
 #### General Rules of Thumb regarding Network Creation and Administration
 1. Algorithms should not be duplicated within a single Layer (i.e. Don't have 2 SpatialPoolers in the same layer for example).
 
