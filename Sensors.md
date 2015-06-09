@@ -62,12 +62,3 @@ The first parameter (SensorFactory) is a [Functional Interface](http://www.lambd
 
 This magical incantation allows us to keep the Sensor creation code very concise while still allowing minimal code to create and return specific types of Sensors!
 
-``` Java
-Sensor.create( f, p -> { f.create(p); } );
-```
-
-
-
-
-By using a [Functional Interface](http://www.lambdafaq.org/what-is-a-functional-interface/)
-_**Sensor::create**_ is a [Method Reference](https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html) which points to the _**Sensor.create()**_ method which takes a _**SensorFactory**_ and a _**SensorParams**_ as parameter arguments.
