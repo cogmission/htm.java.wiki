@@ -78,4 +78,6 @@ Of course, you don't have to know all of this to use the different Sensor creati
 
 All of the Sensors (_**FileSensor**_, _**URISensor**_, even _**ObservableSensor**_), create java.util.Stream(s) internally upon creation. The [Stream](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html) created is a very specialized type called a [BatchedCsvStream](https://github.com/numenta/htm.java/blob/master/src/main/java/org/numenta/nupic/network/sensor/BatchedCsvStream.java#L322) which has two extra beneficial properties:
 
-* It 
+* It incorporates batching when in parallel mode which gives it up to 30% performance increase.
+* It inserts a sequence number as a header in each row so that the stream can be reassembled in order farther down the line as to make cost of reassembling worth the parallelization.
+
