@@ -1,5 +1,7 @@
 **[Hint:]** Drill down into each topic (by clicking the header) for more info.
 
+**NOTE:** Not yet fully complete - all items will have links to more in-depth detail soon (I just needed some sleep :P ) - stay tuned!
+
 #### This is a brief summary of components within a network together with a brief discussion of their usage. Let's list them to get an understanding of what the api is doing underneath - (from bottom to top): 
 
 *** 
