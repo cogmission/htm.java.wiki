@@ -70,3 +70,12 @@ SensorParams.create(Supplier<Keys.Args> keySet, Object... values)
 SensorParams inherits from _**NamedTuple**_ which takes an array of String keys and an array of Object values as its construction parameters. Here, we use the functional interface Supplier which contains one method (get()) that takes no arguments and returns an object (Keys.Args). 
 
 _**Keys.Args**_ is class which returns an array of keys for the type indicated. This means Keys.obs() (or Keys::obs) returns an array of String keys used for retrieving ObservableSensor params from a NamedTuple. Likewise, Keys.path() (or Keys::path) returns keys for a FileSensor, and Keys.uri() (or Keys::uri) returns keys used to retrieve URI information of a URISensor. see the [Args enum](https://github.com/numenta/htm.java/blob/master/src/main/java/org/numenta/nupic/network/sensor/SensorParams.java#L55) in the _**SensorParams**_ java file. 
+
+Of course, you don't have to know all of this to use the different Sensor creation factory methods, but it might prove interesting.
+
+***
+#### Underlying Java 8 Streams
+
+All of the Sensors (_**FileSensor**_, _**URISensor**_, even _**ObservableSensor**_), create java.util.Stream(s) internally upon creation. The [Stream](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html) created is a very specialized type called a [BatchedCsvStream](https://github.com/numenta/htm.java/blob/master/src/main/java/org/numenta/nupic/network/sensor/BatchedCsvStream.java#L322) which has two extra beneficial properties:
+
+* It 
