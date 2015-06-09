@@ -81,3 +81,15 @@ All of the Sensors (_**FileSensor**_, _**URISensor**_, even _**ObservableSensor*
 * It incorporates batching when in parallel mode which gives it up to 30% performance increase.
 * It inserts a sequence number as a header in each row so that the stream can be reassembled in order farther down the line. This allows the parallelization to extend into client (consumer) code much deeper without worrying about how to reassemble later - and thus avoids a performance penalty for reassembly or at least allows us to make the trade-off in our favor. (i.e. when we look at parallelization of the "inhibition phase" of the SpatialPooler later on).
 * It separates the header information so that we can optimally process and create a header for the consuming encoder creation code.
+
+Each of the 3 Sensors is immediately wrapped in an _**HTMSensor**_ class which is the first class in the above construction chain which "knows" anything about the "HTM world". It is responsible for 3 things:
+
+1. Creation of the _**Header**_ class which parses the header information into [FieldMetaTypes](https://github.com/numenta/htm.java/blob/master/src/main/java/org/numenta/nupic/FieldMetaType.java#L38) (which translates **type** information into the appropriate _**Encoder**_ type); and also processes the control columns for turning "learning" on and off and _**TemporalMemory**_ resets.
+
+2. It knows how to "split" a stream for multiple consumers and do "multiplexing" for each consumer to keep the updating in synch.
+
+3. It creates the Encoders for each field type.
+
+When the Sensor is finished being constructed it is ready to be added to a _**Layer**_ but is not yet "hot" (consuming endpoint information) until "start" is called by one of the parent Network components.
+
+**Next:** [Layer](https://github.com/numenta/htm.java/wiki/The-Layer)
