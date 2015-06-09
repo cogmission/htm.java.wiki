@@ -87,7 +87,7 @@ Network network = Network.create("Network API Demo", p)
 
 2. Don't forget to connect Layers or Regions to each other as shown above. Adding a Layer and Region is not the same as connecting them; you must do both or there will be indeterminate behavior.
 
-3. Sensors (FileSensor, URLSensor, ObservableSensor) must be added to a layer that is connected to the bottom of process flow.
+3. Sensors (FileSensor, URISensor, ObservableSensor) must be added to a layer that is connected to the bottom of process flow. FileSensor and URISensor become "hot" the moment start() is called on the network. ObservableSensor's are "push" oriented so start() must be called before pushing data through the network, but obviously nothing will happen until you actually push data through. Each unit of data will ascend the entire network, one at a time - unless you have the SpatialPooler set to train a number of cycles before allowing data up the pipeline. This is accomplished by setting KEY.SP_PRIMER_DELAY with a value > 0, in the Parameters object the Network is configured with.
 
 4. Connections (shown in an example above utilizing the Layer.using() method) should only be shared within and among Layers inside a single Region. Layers themselves will create their own Connections object and any SP and TM within that layer will use the same Connections object (as it should) - but the Layer.using() method overwrites the internally created Connections object with the object specified as an argument to the using() method (allowing sharing between Layers of the same Region if specified). The sharing of Connections between Regions is undefined and will likely result in indeterminate behavior if not causing an Exception.
 
