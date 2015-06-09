@@ -93,6 +93,8 @@ Network network = Network.create("Network API Demo", p)
 
 5. Network._**lookup(String regionName)**_ - returns the Region Object or null if it is not found.
 
+**Note:** Strings were used for lookup so that the various _**connect()**_ methods could be used in "fluent" style without interrupting the declaration flow.
+
 ***
 #### General Rules of Thumb regarding Network Creation and Administration
 1. Algorithms should not be duplicated within a single Layer (i.e. Don't have 2 SpatialPoolers in the same layer for example).
