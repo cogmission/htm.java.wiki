@@ -93,6 +93,25 @@ Network network = Network.create("Network API Demo", p)
 
 5. Network._**lookup(String regionName)**_ - returns the Region Object or null if it is not found.
 
+6 [Sensors](https://github.com/numenta/htm.java/wiki/Sensors) - See below for use of the 3 flavors; or click link to the left to get detailed information.
+
+``` Java
+Sensor.create(FileSensor::create, SensorParams.create(
+                Keys::path, "", ResourceLocator.path("rec-center-hourly.csv")))
+
+Sensor.create(URISensor::create, SensorParams.create(
+                Keys::uri, "", "http://www.metaware.us/nupic/rec-center-hourly.csv"))
+
+
+Publisher manual = Publisher.builder()
+    .addHeader("timestamp,consumption")
+    .addHeader("datetime,float")
+    .addHeader("B")
+    .build();
+Sensor.create(ObservableSensor::create, SensorParams.create(
+                Keys::obs, "", manual))
+```
+
 **Note:** Strings were used for lookup so that the various _**connect()**_ methods could be used in "fluent" style without interrupting the declaration flow.
 
 ***
