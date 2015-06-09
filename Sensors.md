@@ -39,3 +39,4 @@ manual.onNext("7/2/10 2:00,40.4");
 manual.onNext("7/2/10 3:00,123.4");
 
 ```
+**For more info on programmatic manual entry see** [ObservableTest](https://github.com/numenta/htm.java/blob/master/src/test/java/org/numenta/nupic/network/sensor/ObservableSensorTest.java#L101)
