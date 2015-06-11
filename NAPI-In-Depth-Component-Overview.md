@@ -5,7 +5,7 @@
 #### This is a brief summary of components within a network together with a brief discussion of their usage. Let's list them to get an understanding of what the api is doing underneath - (from bottom to top): 
 
 *** 
-* [**Input File Format**](https://github.com/numenta/nupic/wiki/NuPIC-Input-Data-File-Format) - Here is an example input file header: (All headers must have 3 lines - column names; data types;and control flags)  
+* [**Input File Format**](https://github.com/numenta/nupic/wiki/NuPIC-Input-Data-File-Format) - Here is an example input file header: (All headers must have 3 lines - column names; data types; and control flags)  
 
 > timestamp,consumption,type  
 datetime,float,list  
