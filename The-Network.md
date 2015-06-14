@@ -1,1 +1,1 @@
-![](http://metaware.us/nupic/NetworkArchitecture.png)
+![](http://metaware.us/nupic/RegionArchitecture.png)
