@@ -80,6 +80,24 @@ fieldEncodings.put("timestamp", inner);
 p.setParameterByKey(KEY.FIELD_ENCODING_MAP, fieldEncodings);
 ```
 
+**Note:** There are other fields (other then TOFD [time of day]) within a DateEncoder which may be individually configured for encoding. For others please see the [DateEncoder javadoc](http://numenta.org/docs/htm.java/org/numenta/nupic/encoders/DateEncoder.html), and the [Parameters.KEYS](http://numenta.org/docs/htm.java/org/numenta/nupic/Parameters.KEY.html). The DateEncoder Parameters keys are (for convenience):
+``` Java
+KEY.DATEFIELD_CUSTOM 
+KEY.DATEFIELD_DOFW 
+KEY.DATEFIELD_FORMATTER 
+KEY.DATEFIELD_HOLIDAY 
+KEY.DATEFIELD_PATTERN 
+KEY.DATEFIELD_SEASON 
+KEY.DATEFIELD_TOFD 
+KEY.DATEFIELD_WKEND 
+KEY.DUTY_CYCLE_PERIOD 
+```
+
+The line: inner.put(KEY.DATEFIELD_TOFD.getFieldName(), new Tuple(21,9.5)); // Time of day
+
+Has an **Tuple** argument, which is a pair of settings, the first being the number of bits to use for the representation ("0" turns it off). And the second is the "radius" or duration in the parameter's units (for TOFD "time of day", the default radius is 4 (four hours)).
+
+
 #### Anomaly Parameters
 
 If you should need to customize an _**Anomaly**_ computer's settings, it can be done like this:
