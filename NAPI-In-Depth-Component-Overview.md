@@ -4,7 +4,9 @@
 
 ![](http://metaware.us/nupic/layers00.gif)
 
-#### This is a brief summary of components within a network together with a brief discussion of their usage. Let's list them to get an understanding of what the api is doing underneath - (from bottom to top): 
+#### This is a brief summary of components within a network together with a brief discussion of their usage. Let's list them to get an understanding of what the api is doing underneath 
+
+Top down...
 
 ***
 ### Intra - Network
