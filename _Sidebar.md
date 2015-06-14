@@ -1,7 +1,6 @@
 * [Introduction (Home)](https://github.com/numenta/htm.java/wiki#introduction)
 * [Usability](https://github.com/numenta/htm.java/wiki/Usability)
 * [Architecture](https://github.com/numenta/htm.java/wiki/Architecture)
-* [Network API (NAPI) Intro](https://github.com/numenta/htm.java/wiki/HTM.java-Receives-New-Network-API-(NAPI))
 * [NAPI Quick Start Guide](https://github.com/numenta/htm.java/wiki/NAPI-Quick-Start-Guide)
 * [NAPI In Depth](https://github.com/numenta/htm.java/wiki/NAPI-In-Depth-Component-Overview)
 * [Roadmap](https://github.com/numenta/htm.java/wiki/Roadmap)
