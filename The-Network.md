@@ -6,3 +6,5 @@ To create a Network, you simply call the static factory method on Network like t
 ``` Java
 Network.create("Optional Name", <Some Parameters>);
 ```
+
+...as you can see, you can give it an optional name, and a set of [Parameters](https://github.com/numenta/htm.java/wiki/Parameters). The same "Parameters" may be used at the Layer level also when creating Layers. 
