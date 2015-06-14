@@ -8,7 +8,6 @@
 
 ***
 ### Intra - Network
-***
 
 *** 
 * **Network** - Contains all constructs and is the "typical" interface through which a network is used. 
