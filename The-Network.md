@@ -1,0 +1,1 @@
+![](http://metaware.us/nupic/NetworkArchitecture.png)
