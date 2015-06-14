@@ -7,7 +7,7 @@
 #### This is a brief summary of components within a network together with a brief discussion of their usage. Let's list them to get an understanding of what the api is doing underneath - (from bottom to top): 
 
 ***
-### Intra - Network
+## Intra - Network
 
 *** 
 * **Network** - Contains all constructs and is the "typical" interface through which a network is used. 
@@ -20,7 +20,7 @@ Networks can contain multiple Regions which in turn (as stated above), can conta
 * **Layer** - Created by a factory method of _**Network**_, this is a network specific construct which is the container for all algorithms. Layers **are** the structure or allegory for the physical layers found in the neocortex. Layers contain the columns and cells discretely used by its configured algorithms (meaning two layers must be specifically configured to share columns, cells or _**Connections**_ objects - which is possible). Multiple _**Layers**_ may be connected together within a given _**Region**_.
 
 ***
-#### Intra-Layer
+## Intra - Layer
 
 ***  
 * **Anomaly** - The anomaly computer. Can be used as shown above or can be further customized by creation outside of the fluent network declaration.
@@ -50,7 +50,7 @@ _This method statement which is specifically injected here, tells the framework 
 
 
 ***
-#### Intra - Sensor
+## Intra - Sensor
 
 *** 
 * **[Sensor](https://github.com/numenta/htm.java/wiki/Sensors)** - Contains 3 flavors: _**FileSensor**_, _**URLSensor**_, _**ObservableSensor**_. These specify different ways to connect to data and submit input into a network.
