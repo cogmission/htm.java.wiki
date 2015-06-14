@@ -11,7 +11,7 @@
 
 *** 
 ![](http://metaware.us/nupic/RegionArchitecture.png)
-* **Network** - Contains all constructs and is the "typical" interface through which a network is used. 
+* **[Network](https://github.com/numenta/htm.java/wiki/The-Network)** - Contains all constructs and is the "typical" interface through which a network is used. 
 Networks can contain multiple Regions which in turn (as stated above), can contain multiple Layers.
 
 *** 
