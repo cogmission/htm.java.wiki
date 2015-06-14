@@ -2,6 +2,8 @@
 
 **NOTE:** Not yet fully complete - **all items will have links to more in-depth detail soon**  - stay tuned!
 
+![](http://metaware.us/nupic/layers00.gif)
+
 #### This is a brief summary of components within a network together with a brief discussion of their usage. Let's list them to get an understanding of what the api is doing underneath - (from bottom to top): 
 
 *** 
