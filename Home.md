@@ -1,4 +1,4 @@
-# htm.java Wiki
+# HTM.java Wiki
 
 ###Welcome to the HTM.java wiki! 
 
