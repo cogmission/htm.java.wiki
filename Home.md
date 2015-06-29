@@ -2,7 +2,7 @@
 
 ###Welcome to the HTM.java wiki! 
 
-##### 06/06/2015 - (Newly update entire wiki for arrival of new [Network API](http://numenta.org/blog/2015/06/08/htm-java-receives-new-network-api.html)
+##### 06/06/2015 - (Newly updated entire wiki for arrival of new [Network API])(http://numenta.org/blog/2015/06/08/htm-java-receives-new-network-api.html)
 
 The official wiki for the **Java&trade;** language port of the [_**Numenta Platform for Intelligent Computing**_ **(NuPIC)**](http://github.com/numenta/nupic)
 
