@@ -8,5 +8,5 @@
 * [Eclipse (_Dev Setup_)](https://github.com/numenta/htm.java/wiki/Eclipse-Setup-Tips)
 * [Anomaly Prediction](https://github.com/numenta/htm.java/wiki/Anomaly-Detection-Module)
 * [Test Coverage Reports](https://coveralls.io/jobs/4164658)
-* [Cortical.io Demos] (https://github.com/numenta/htm.java/tree/master/src/main/java/org/numenta/nupic/examples/cortical_io)
-* [Hot Gym Demo](https://github.com/numenta/htm.java/tree/master/src/main/java/org/numenta/nupic/examples/napi/hotgym)
+* [Cortical.io Demos] (https://github.com/numenta/htm.java-examples/tree/master/src/main/java/org/numenta/nupic/examples/cortical_io)
+* [Hot Gym Demo](https://github.com/numenta/htm.java-examples/tree/master/src/main/java/org/numenta/nupic/examples/napi/hotgym)
