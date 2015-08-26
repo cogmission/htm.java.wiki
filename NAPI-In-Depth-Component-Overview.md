@@ -80,7 +80,7 @@ p.put(KEY.DATEFIELD_PATTERN.getFieldName(), "MM/dd/YY HH:mm");
 ```
 Where all Date formats follow the normal Java conventions seen here: [from Joda Time Library](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html) 
 
-For example formats, see the [DateEncoder](https://github.com/cogmission/htm.java/blob/netprep/src/main/java/org/numenta/nupic/encoders/DateEncoder.java#L117) class
+For example formats, see the [DateEncoder](https://github.com/numenta/htm.java/blob/master/src/main/java/org/numenta/nupic/encoders/DateEncoder.java#L117) class
 
 *** 
 * [**Parameters**](https://github.com/numenta/htm.java/wiki/Parameters) - Settings containers used as arguments to the _**Network.create()**_ methods. The "harness" classes help to keep the code concise by offloading parameter configuration to another general class. These may or may not be configured to your liking, and are used for demonstration purposes here.
