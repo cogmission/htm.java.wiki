@@ -13,7 +13,7 @@ Basically, the architecture is separated into:
 
 3. Operations - Algorithms such as the methods on SpatialPooler, TemporalMemory, SparseBinaryMatrix etc.
 
-Additionally, the [Connections](http://www.cogmission.ai/nupic/java/doc/org/numenta/nupic/research/Connections.html) class acts as the "memory" that is passed in to the methods of the SpatialPooler and TemporalMemory. Currently, the Connections (memory object) contains both the "Structure" and the "Data", but the "structure" can (and probably will in the future) be separated out such that 1 or more identical structures (structures containing the same topology) can be used independently by "Operations" using any arbitrary collection of "Data" that is appropriate for a given structure's topology.
+Additionally, the [Connections](http://numenta.org/docs/htm.java/org/numenta/nupic/Connections.html) class acts as the "memory" that is passed in to the methods of the SpatialPooler and TemporalMemory. Currently, the Connections (memory object) contains both the "Structure" and the "Data", but the "structure" can (and probably will in the future) be separated out such that 1 or more identical structures (structures containing the same topology) can be used independently by "Operations" using any arbitrary collection of "Data" that is appropriate for a given structure's topology.
 
 The above separation will allow total freedom of reuse, elimination of redundancy with multiple hierarchies, memory conservation, serialization/persistence, and isolation for the purposes of adding concurrency or parallelism later.
 
