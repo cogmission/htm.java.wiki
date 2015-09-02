@@ -4,6 +4,8 @@ Summary of problems:
 * gradle picked up JVM other than 1.8 (fix default-java symlink)
 * gradle version too old (update gradle from PPA)
 
+## Gradle JAVA_HOME problem
+
 A user found the following solution: [See this for further reference](http://stackoverflow.com/questions/22307516/gradle-finds-wrong-java-home-even-though-its-correctly-set)
 
 ***
@@ -48,6 +50,8 @@ JVM: 1.8.0_60 (Oracle Corporation 25.60-b23)
 OS: Linux 3.13.0-63-generic amd64
 ```
 
+## Gradle too old (no support for `jcenter()`)
+
 Which moves me to another error: 
 ```
 $ gradle check
@@ -63,4 +67,10 @@ A problem occurred evaluating root project 'htm.java'.
 ```
 
 For which I found: https://stackoverflow.com/questions/27470443/could-not-find-method-jcenter-for-arguments-on-repository-container 
-..(can you add gradle version check to the requirements?) I'll try to find gradle >1.7 for ubuntu, or theres a workaround in the link.
+
+Fix: Install a newer Gradle from PPA
+```
+sudo add-apt-repository ppa:cwchien/gradle
+sudo apt-get update
+sudo apt-get install gradle
+```
