@@ -4,6 +4,8 @@
 
 **Newly updated now that the goal of a Network API has been reached!**
 
+* **Serialization** - We need to be able to save and reload a network configuration.
+
 * **Swarming** - We now need to add the Particle Swarm algorithms which are used to converge on the optimal configuration setup for a given Network architecture's model(s). The current home for the code that will be ported can be found [here](https://github.com/numenta/nupic/tree/master/nupic/swarming) but will be separated out to be used as a standalone algorithmic library.
 
 * **Layer** - The physical column/cell matrix needs to be pulled out of the _**Connections**_ class and housed inside the _**Layer**_ class. It has a method (Layer.using()) which is used to share the Connections class across more than one Layer; but now it needs to have a "Matrix?" class which can be shared across multiple layers if necessary, but that lives essentially within a single Layer by default. Layers describe an atomic algorithmic process (there being 6 of them, each playing their own part) but they all impact a single group of columns and cells within those columns.
