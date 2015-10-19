@@ -12,3 +12,5 @@
 * [Hot Gym Demo](https://github.com/numenta/htm.java-examples/tree/master/src/main/java/org/numenta/nupic/examples/napi/hotgym)
 * [Linux Gradle Help](https://github.com/numenta/htm.java/wiki/Gradle---JAVA_HOME-Issue-Resolution)
 * [What needs doing?](https://github.com/numenta/htm.java/wiki/Call-To-Arms)
+* [Performance Benchmarks with jmh - blog](http://numenta.org/blog/2015/02/10/htm-java-receives-benchmark-harness.html)
+* [BLOG: Join the "cogmission"](http://cogmission.ai)
