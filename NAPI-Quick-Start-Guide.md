@@ -23,7 +23,7 @@ Network network = Network.create("Network API Demo", p)         // Name the Netw
 network.start();
 ```
 
-(class NetworkDemoHarness is no longer located in htm.java package, you can find it [here](https://github.com/numenta/htm.java-examples/blob/fe8edba0f15868734634520257a3e5324dad4d92/src/main/java/org/numenta/nupic/examples/napi/hotgym/NetworkDemoHarness.java))
+(class NetworkDemoHarness is no longer located in htm.java package, you can find it [here](https://github.com/numenta/htm.java-examples/blob/fe8edba0f15868734634520257a3e5324dad4d92/src/main/java/org/numenta/nupic/examples/napi/hotgym/NetworkDemoHarness.java)) in htm.java's new "Demo & Example" repo.
 
 **...and that's it!**  The above network (while simple), contains a full complement of all NuPIC algorithms and computational components. 
 
