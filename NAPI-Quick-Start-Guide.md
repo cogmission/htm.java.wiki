@@ -10,15 +10,15 @@ Here's an example of the code it takes to get a full featured network up and run
 Parameters p = NetworkDemoHarness.getParameters(); // "Default" test parameters (you will need to tweak)
 p = p.union(NetworkDemoHarness.getNetworkDemoTestEncoderParams()); // Combine "default" encoder parameters.
 
-Network network = Network.create("Network API Demo", p)
-    .add(Network.createRegion("Region 1")
-        .add(Network.createLayer("Layer 2/3", p)
-            .alterParameter(KEY.AUTO_CLASSIFY, Boolean.TRUE)
-            .add(Anomaly.create())
-            .add(new TemporalMemory())
-            .add(new SpatialPooler())
+Network network = Network.create("Network API Demo", p)         // Name the Network whatever you wish...
+    .add(Network.createRegion("Region 1")                       // Name the Region whatever you wish...
+        .add(Network.createLayer("Layer 2/3", p)                // Name the Layer whatever you wish...
+            .alterParameter(KEY.AUTO_CLASSIFY, Boolean.TRUE)    // (Optional) Add a CLAClassifier
+            .add(Anomaly.create())                              // (Optional) Add an Anomaly detector
+            .add(new TemporalMemory())                          // Core Component but also it's "optional"
+            .add(new SpatialPooler())                           // Core Component, but also "optional"
             .add(Sensor.create(FileSensor::create, SensorParams.create(
-                Keys::path, "", ResourceLocator.path("rec-center-hourly.csv"))))));
+                Keys::path, "", ResourceLocator.path("rec-center-hourly.csv"))))));  // Sensors automatically connect to your source data, but you may omit this and pump data direction in!
 
 network.start();
 ```
