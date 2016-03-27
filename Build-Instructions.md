@@ -38,7 +38,7 @@ Are you sure? (y/n): y
 ```
 
 ### Build the Docker Image
-The docker image, which you simply build once, contains OpenJDK 8 and Gradle.   It doesn't contain any **HTM.java** source code; when we later run the container, the source code is read directly from your project folder.
+The docker image, which you simply build once, contains OpenJDK 8 and Gradle.   It doesn't contain any **HTM.java** source code; when we later run the container, the source code is **read directly from your project folder.**
 
 ```
 [htm.java]$ docker build -t $USER/htm.java .
