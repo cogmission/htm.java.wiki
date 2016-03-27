@@ -7,8 +7,8 @@ Next: [NAPI In Depth Overview](https://github.com/numenta/htm.java/wiki/NAPI-In-
 Here's an example of the code it takes to get a full featured network up and running:
 
 ``` Java
-Parameters p = NetworkDemoHarness.getParameters();
-p = p.union(NetworkDemoHarness.getNetworkDemoTestEncoderParams());
+Parameters p = NetworkDemoHarness.getParameters(); // "Default" test parameters (you will need to tweak)
+p = p.union(NetworkDemoHarness.getNetworkDemoTestEncoderParams()); // Combine "default" encoder parameters.
 
 Network network = Network.create("Network API Demo", p)
     .add(Network.createRegion("Region 1")
@@ -25,7 +25,7 @@ network.start();
 
 (class NetworkDemoHarness is no longer located in htm.java package, you can find it [here](https://github.com/numenta/htm.java-examples/blob/fe8edba0f15868734634520257a3e5324dad4d92/src/main/java/org/numenta/nupic/examples/napi/hotgym/NetworkDemoHarness.java))
 
-**...and that's it!**  The above network (while simple), contains a full complement of all NuPIC algorithms and computational devices. 
+**...and that's it!**  The above network (while simple), contains a full complement of all NuPIC algorithms and computational components. 
 
 #### Some more involved examples:
 
