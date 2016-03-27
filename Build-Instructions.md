@@ -23,7 +23,7 @@ gradle -Pskipbench check  # Executes the tests w/o running the benchmarks
 ## Reference Build Environment
 As a convenience to developers, we provide a docker image with the needed software to build the HTM.java library from sources.  This approach relies on the [Docker Toolbox](https://www.docker.com/products/docker-toolbox), which is installable on Mac and Windows.   If you're using Linux, skip to the [Build the Docker Image](#build-the-docker-image) section.
 
-Below we'll use a technique to share your cloned **HTM.java** sources from your project folder into a docker container, then build the library with `gradle`.    The build outputs are written back to your project folder, not isolated within the container.
+Below we'll use a technique to share your cloned **HTM.java** sources from your project folder into a docker container, then build the library with `gradle`.    The build outputs are **written back to your project folder, not isolated within the container.**
 
 ### Install Docker Toolbox
 Follow the instructions on the toolbox site, then open the quickstart terminal.   You should adjust the memory settings on the toolbox VM, because the default (2GB) is insufficient for the unit test suite.
