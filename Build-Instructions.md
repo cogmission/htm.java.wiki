@@ -72,7 +72,7 @@ You can remotely debug the unit tests from your host into the container.   Simpl
 ```
 [htm.java]$ docker-machine ip default
 192.168.99.100
-[htm.java]$ docker run -it --rm -v `pwd`:/home/vagrant/htm.java $USER/htm.java
+[htm.java]$ docker run -it --rm -p 5005:5005 -v `pwd`:/home/vagrant/htm.java $USER/htm.java
 vagrant@19e4d58730c4:~$ cd htm.java
 vagrant@19e4d58730c4:~/htm.java$ gradle -Dtest.debug -Pskipbench check
 ...
