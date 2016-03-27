@@ -78,6 +78,6 @@ vagrant@19e4d58730c4:~/htm.java$ gradle -Dtest.debug -Pskipbench check
 ...
 Listening for transport dt_socket at address: 5005
 
-# attach to 192.168.99.100:5005
+# attach to 192.168.99.100:5005 from within your IDE!
 
 ```
