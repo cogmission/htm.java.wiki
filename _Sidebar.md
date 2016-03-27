@@ -1,4 +1,5 @@
 * [Introduction (Home)](https://github.com/numenta/htm.java/wiki#introduction)
+* [History & News Archives...](https://github.com/numenta/htm.java/wiki/News-Archives...)
 * [Usability](https://github.com/numenta/htm.java/wiki/Usability)
 * [Architecture](https://github.com/numenta/htm.java/wiki/Architecture)
 * [NAPI Quick Start Guide](https://github.com/numenta/htm.java/wiki/NAPI-Quick-Start-Guide)
