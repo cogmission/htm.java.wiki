@@ -85,7 +85,7 @@ Network network = Network.create("Network API Demo", p)
 
 ***
 #### Special "Fluent" methods
-1. Layer.**using(Connections)** - Used to set or share a _**Connections**_ object between two Layers where one Layer has a SpatialPooler and the next Layer has a TemporalMemory - and for some reason you need to separate the two algorithms into different Layers.
+1. Layer.**using(Connections)** - Used to set or share a _**Connections**_ object between two Layers where one Layer has a SpatialPooler and the next Layer has a TemporalMemory - and for some reason you need to separate the two algorithms into different Layers but still wish to "share" the [Connections.java](https://github.com/numenta/htm.java/blob/master/src/main/java/org/numenta/nupic/Connections.java) object.
 
 2. Layer.**alterParameter(KEY.<some key>, value)** - Used to set a value on a Layer _**WITHOUT**_ affecting the Parameters object set in other locations - even though it may be the same Parameters object. This creates a copy locally and all subsequent changes to the original Parameters object will not affect the Layer in question from that time on.
 
