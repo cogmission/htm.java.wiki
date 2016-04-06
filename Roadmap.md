@@ -4,7 +4,7 @@
 
 **Newly updated now that the goal of a Network API has been reached!**
 
-* **Serialization** - We need to be able to save and reload a network configuration.
+* ~~**Serialization** - We need to be able to save and reload a network configuration.~~ **Done!**
 
 * **Swarming** - We now need to add the Particle Swarm algorithms which are used to converge on the optimal configuration setup for a given Network architecture's model(s). The current home for the code that will be ported can be found [here](https://github.com/numenta/nupic/tree/master/nupic/swarming) but will be separated out to be used as a standalone algorithmic library.
 
